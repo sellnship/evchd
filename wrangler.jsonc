@@ -1,0 +1,21 @@
+// Cloudflare Workers deployment for www.evchandigarh.in.
+// The site is fully static (Astro build -> dist/). Static assets are served
+// for free; the small Worker script only runs for /admin paths, which it
+// proxies to the admin app (same behaviour as the old vercel.json rewrites).
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "evchd",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "not_found_handling": "404-page",
+    "html_handling": "auto-trailing-slash",
+    "run_worker_first": ["/admin", "/admin/*", "/_admin-astro/*"]
+  },
+  "vars": {
+    "ADMIN_ORIGIN": "https://evchd-admin.vercel.app"
+  }
+}
