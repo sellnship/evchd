@@ -1,0 +1,37 @@
+---
+/**
+ * LegalPage — shared shell for Privacy / Terms / Disclaimer (EN + HI).
+ * Same .page / .prose styling as About and Editorial policy, plus a dated
+ * "Last updated" line. Body content comes through the slot.
+ */
+import '../styles/inner.css';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Eyebrow from './Eyebrow.astro';
+
+interface Props {
+  title: string;
+  description: string;
+  eyebrow: string;
+  heading: string;
+  lede: string;
+  updatedLabel: string;
+}
+const { title, description, eyebrow, heading, lede, updatedLabel } = Astro.props;
+---
+<BaseLayout title={title} description={description} type="website">
+  <section class="page">
+    <header class="page-head">
+      <Eyebrow text={eyebrow} />
+      <h1 class="page-title disp">{heading}</h1>
+      <p class="page-lede">{lede}</p>
+      <p class="legal-updated mono">{updatedLabel}</p>
+    </header>
+    <div class="page-body prose">
+      <slot />
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .legal-updated { margin-top: 18px; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-soft); }
+</style>

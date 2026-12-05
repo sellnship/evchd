@@ -13,6 +13,7 @@ const entries = (await getCollection('glossary', ({ data }) => !data.draft && da
   title="Glossary — EV Chandigarh"
   description="Plain-language definitions for the EV terms that actually matter — kWh, range, low-speed exemption, slabs and more."
   type="website"
+  noindex={entries.length === 0}
 >
   <section class="listing wrap">
     <header class="listing-head">

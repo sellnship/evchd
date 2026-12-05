@@ -1,0 +1,78 @@
+---
+/**
+ * AuthorPage — /authors/<id> and /hi/authors/<id>. Bio, expertise, the group
+ * disclosure, and every published article the person wrote or reviewed.
+ */
+import '../styles/inner.css';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Eyebrow from './Eyebrow.astro';
+import FeaturedCard from './FeaturedCard.astro';
+import { getCollection } from 'astro:content';
+import { useTranslations, localizePath, type Lang } from '../i18n';
+import type { Author } from '../data/types';
+
+interface Props { author: Author; lang: Lang }
+const { author, lang } = Astro.props;
+const t = useTranslations(lang);
+const site = 'https://www.evchandigarh.in';
+
+const SECTIONS = ['guides', 'compare', 'news', 'blog'] as const;
+const items: { href: string; img: string; alt: string; cat: string; title: string; desc: string; date: Date }[] = [];
+for (const section of SECTIONS) {
+  const entries = await getCollection(section as any, ({ data }: any) => !data.draft && data.lang === lang);
+  for (const e of entries as any[]) {
+    if (e.data.author !== author.id && e.data.reviewedBy !== author.id) continue;
+    const slug = lang === 'hi' ? e.id.replace(/^hi\//, '') : e.id;
+    items.push({
+      href: localizePath(`/${section}/${slug}`, lang),
+      img: e.data.heroImage, alt: e.data.imageAlt || e.data.title, cat: e.data.category,
+      title: e.data.title, desc: e.data.description, date: e.data.dateModified ?? e.data.datePublished,
+    });
+  }
+}
+items.sort((a, b) => +b.date - +a.date);
+
+const role = (lang === 'hi' && author.role_hi) || author.role;
+const bio = (lang === 'hi' && author.bio_hi) || author.bio;
+const L = lang === 'hi'
+  ? { eyebrow: 'लेखक', expertise: 'विशेषज्ञता', written: 'इनके लिखे या जाँचे लेख', none: 'अभी कोई लेख नहीं।', contact: 'संपर्क' }
+  : { eyebrow: 'Author', expertise: 'Areas of expertise', written: 'Articles written or reviewed', none: 'No articles yet.', contact: 'Contact' };
+
+const jsonld = {
+  '@context': 'https://schema.org',
+  '@type': 'ProfilePage',
+  mainEntity: {
+    '@type': 'Person', name: author.name, jobTitle: author.role, description: author.bio,
+    url: new URL(localizePath(`/authors/${author.id}`, lang), site).href,
+    worksFor: { '@type': 'Organization', name: 'SellnShip Solutions Private Limited' },
+    knowsAbout: author.expertise,
+  },
+};
+---
+<BaseLayout title={`${author.name} — EV Chandigarh`} description={bio.slice(0, 155)} type="website">
+  <section class="page">
+    <header class="page-head">
+      <Eyebrow text={L.eyebrow} />
+      <h1 class="page-title disp">{author.name}</h1>
+      <p class="page-lede">{role}</p>
+    </header>
+    <div class="page-body prose">
+      <p>{bio}</p>
+      <h2>{L.expertise}</h2>
+      <ul>{((lang === 'hi' && author.expertise_hi) || author.expertise).map((x) => <li>{x}</li>)}</ul>
+      <p class="author-disclosure">{t('disclosure.group')}</p>
+      <p><a href={localizePath('/contact', lang)}>{L.contact} →</a></p>
+    </div>
+  </section>
+  <section class="listing wrap">
+    <header class="listing-head"><Eyebrow text={L.written} /></header>
+    {items.length > 0
+      ? <div class="feat-grid">{items.map(({ date, ...c }) => <FeaturedCard {...c} />)}</div>
+      : <p class="mono">{L.none}</p>}
+  </section>
+  <script type="application/ld+json" set:html={JSON.stringify(jsonld)} />
+</BaseLayout>
+
+<style>
+  .author-disclosure { font-size: .9rem; color: var(--ink-soft); }
+</style>

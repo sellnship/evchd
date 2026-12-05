@@ -8,25 +8,51 @@
       "name": "Rajinder Singh",
       "role": "Chief Advisor, EV Chandigarh",
       "bio": "Rajinder Singh has spent over 25 years in the two-wheeler and electric-mobility industry. As Chief Advisor at EV Chandigarh, he helps Tricity riders choose the right low-speed EV for their commute, their budget and the rules that actually apply in Chandigarh, Mohali and Panchkula.",
-      "expertise": ["Low-speed electric scooters", "Tricity RTO and licence rules", "EV running costs and charging", "Choosing the right scooter for a commute"],
-      "photo": "/images/authors/rajinder-singh.jpg"
+      "expertise": [
+        "Low-speed electric scooters",
+        "Tricity RTO and licence rules",
+        "EV running costs and charging",
+        "Choosing the right scooter for a commute"
+      ],
+      "photo": "/images/authors/rajinder-singh.jpg",
+      "role_hi": "मुख्य सलाहकार, EV Chandigarh",
+      "bio_hi": "Rajinder Singh को टू-व्हीलर और इलेक्ट्रिक-मोबिलिटी इंडस्ट्री में 25 साल से ज़्यादा का अनुभव है। EV Chandigarh के मुख्य सलाहकार के तौर पर वे Tricity के राइडर्स को उनकी रोज़ की राइड, बजट और Chandigarh, Mohali व Panchkula में सच में लागू नियमों के हिसाब से सही लो-स्पीड EV चुनने में मदद करते हैं।",
+      "expertise_hi": [
+        "लो-स्पीड इलेक्ट्रिक स्कूटर",
+        "Tricity के RTO और लाइसेंस नियम",
+        "EV चलाने और चार्जिंग का खर्चा",
+        "रोज़ की राइड के लिए सही स्कूटर चुनना"
+      ]
     },
     {
       "id": "akhil-verma",
       "name": "Er. Akhil Verma",
       "role": "Founder & Director, SellnShip Solutions Pvt. Ltd.",
       "bio": "Er. Akhil Verma is the Founder and Director of SellnShip Solutions Private Limited, the company behind EV Chandigarh, leading its electric-mobility initiatives across the Tricity.",
-      "expertise": ["Electric mobility", "EV retail", "Tricity EV market"],
-      "photo": "/images/authors/akhil-verma.jpg"
+      "expertise": [
+        "Electric mobility",
+        "EV retail",
+        "Tricity EV market"
+      ],
+      "photo": "/images/authors/akhil-verma.jpg",
+      "role_hi": "संस्थापक और डायरेक्टर, SellnShip Solutions Pvt. Ltd.",
+      "bio_hi": "Er. Akhil Verma, SellnShip Solutions Private Limited के संस्थापक और डायरेक्टर हैं — वही कंपनी जो EV Chandigarh प्रकाशित करती है। वे Tricity में कंपनी की इलेक्ट्रिक-मोबिलिटी पहल का नेतृत्व करते हैं।",
+      "expertise_hi": [
+        "इलेक्ट्रिक मोबिलिटी",
+        "EV रिटेल",
+        "Tricity का EV बाज़ार"
+      ]
     }
   ],
   "publisher": {
     "name": "EV Chandigarh",
     "legal_entity": "SellnShip Solutions Private Limited",
-    "address": "SCO 97, Sector 44C, Chandigarh 160047",
+    "address": "SCO 97, Sector 44C, Chandigarh 160047, India",
     "phone": "+91 94248 50002",
     "whatsapp": "919424850002",
     "hours": "Mon–Sat, 10am–7pm; Sun closed",
-    "note": "whatsapp is country-code + number with no symbols, for wa.me pre-fill links. Confirm hours."
+    "note": "whatsapp is country-code + number with no symbols, for wa.me pre-fill links. Confirm hours.",
+    "email": "hello@evchandigarh.in",
+    "related_site": "https://evchandigarh.com"
   }
 }

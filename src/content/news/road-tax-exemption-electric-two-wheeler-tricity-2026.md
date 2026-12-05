@@ -7,7 +7,7 @@ heroImage: "/images/sector-road.webp"
 author: "rajinder-singh"
 reviewedBy: "rajinder-singh"
 datePublished: 2026-06-14
-dateModified: 2026-06-14
+dateModified: 2026-12-05
 tags: ["policy", "road tax", "registration", "Chandigarh", "Punjab"]
 draft: false
 ---
@@ -27,6 +27,22 @@ So if a salesperson presents the "100% road-tax exemption" as a special reason t
 - **Buying licence-free (≤25 km/h, ≤250W):** you already pay ₹0 road tax and skip registration — the 2026 exemption doesn't change your maths.
 - **Buying a registered/faster EV:** the 100% road-tax exemption is a real saving worth confirming at your RTO.
 - **Either way:** confirm the motor is rated ≤250W (continuous) and the top speed ≤25 km/h on the dealer's spec sheet before assuming a scooter is licence-free.
+
+## If you're buying a registered EV
+
+The road-tax waiver is one line on the on-road price, not the whole of it. A registered electric two-wheeler still goes through the RTO, carries a number plate and needs valid motor insurance (third-party cover is mandatory). When you compare quotes:
+
+- **Ask for the on-road breakup in writing.** It should list the ex-showroom price, insurance, registration-related charges and road tax separately, with road tax shown as ₹0 in Chandigarh and Mohali.
+- **Check which waivers apply on the date you register.** EV incentives are set by notifications that can be revised. Confirm the position at your RTO or on the state transport department's website rather than relying on a past quote.
+- **Compare like with like.** Two dealers' "on-road" figures can include different insurance covers and accessories. Line the components up before deciding which deal is cheaper.
+
+## Panchkula buyers
+
+Panchkula falls under Haryana's transport department, and its treatment of EVs isn't the same instrument as Chandigarh's or Punjab's. If you live in Panchkula, or will register a vehicle there, confirm the current road-tax position with the Panchkula RTO before you rely on a ₹0 figure.
+
+## Why the low-speed point matters
+
+Road-tax waivers are often used in sales pitches as a reason to buy now. For a licence-free scooter that pitch is empty: the saving was never there to lose, because exempt scooters aren't registered at all. Judge a low-speed scooter on range, battery type, build and after-sales support instead.
 
 ## Sources
 

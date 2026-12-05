@@ -1,0 +1,50 @@
+---
+/**
+ * CookieNotice — a small, non-blocking bar at the bottom of the viewport.
+ * Shown until dismissed; the dismissal is remembered in localStorage (wrapped
+ * in try/catch so private modes that throw never break the page). It never
+ * covers content permanently and doesn't block scrolling or clicks elsewhere.
+ */
+import { getLangFromUrl, useTranslations, localizePath } from '../i18n';
+const lang = getLangFromUrl(Astro.url);
+const t = useTranslations(lang);
+---
+<div class="cookie-notice" role="region" aria-label={t('cookie.aria')} hidden>
+  <p>{t('cookie.text')} <a href={localizePath('/privacy-policy', lang)}>{t('cookie.link')}</a>.</p>
+  <button type="button" class="cookie-ok">{t('cookie.ok')}</button>
+</div>
+
+<script is:inline>
+  (function () {
+    var KEY = 'evchd-cookie-ok';
+    var el = document.querySelector('.cookie-notice');
+    if (!el) return;
+    var seen = false;
+    try { seen = localStorage.getItem(KEY) === '1'; } catch (e) {}
+    if (seen) return;
+    el.hidden = false;
+    el.querySelector('.cookie-ok').addEventListener('click', function () {
+      el.hidden = true;
+      try { localStorage.setItem(KEY, '1'); } catch (e) {}
+    });
+  })();
+</script>
+
+<style>
+  .cookie-notice {
+    position: fixed; left: 12px; right: 12px; bottom: 12px; z-index: 50;
+    display: flex; align-items: center; justify-content: space-between; gap: 14px;
+    max-width: 720px; margin: 0 auto; padding: 12px 16px;
+    background: var(--night); color: var(--concrete);
+    border: 1px solid rgba(233, 230, 223, 0.18);
+    font-size: .88rem; line-height: 1.45;
+  }
+  .cookie-notice[hidden] { display: none; }
+  .cookie-notice a { color: #9db5ff; text-decoration: underline; }
+  .cookie-ok {
+    flex: none; min-height: 44px; min-width: 64px; padding: 0 16px; cursor: pointer;
+    font: 700 12px/1 "Space Mono", monospace; letter-spacing: .08em; text-transform: uppercase;
+    color: var(--night); background: var(--concrete); border: 0;
+  }
+  .cookie-ok:focus-visible { outline: 2px solid #9db5ff; outline-offset: 2px; }
+</style>

@@ -4,67 +4,67 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import Eyebrow from '../components/Eyebrow.astro';
 import Divider from '../components/Divider.astro';
 import { authors } from '../data/types';
-import { whatsappHref, useTranslations } from '../i18n';
+import { whatsappHref, useTranslations, SALES_REL } from '../i18n';
 
 const site = 'https://www.evchandigarh.in';
 const pub = authors.publisher;
-const ph = (s?: string) => !s || /REPLACE/i.test(s);
-const show = (s?: string) => (ph(s) ? '—' : s);
 const t = useTranslations('en');
 const waHref = whatsappHref('en');
-const telHref = ph(pub.phone) ? null : `tel:${pub.phone.replace(/\s+/g, '')}`;
+const telHref = `tel:${pub.phone.replace(/\s+/g, '')}`;
 
-// Show the "details are placeholders" note ONLY while a real placeholder remains.
-const hasPlaceholders = [pub.legal_entity, pub.address, pub.hours, pub.phone, pub.whatsapp].some(ph);
-
-const info: { label: string; value?: string; href?: string | null; newTab?: boolean }[] = [
+const info: { label: string; value: string; href?: string; rel?: string; newTab?: boolean }[] = [
   { label: 'Publication', value: pub.name },
-  { label: 'Legal entity', value: show(pub.legal_entity) },
-  { label: 'Address', value: show(pub.address) },
-  { label: 'Hours', value: show(pub.hours) },
-  { label: 'Phone', value: show(pub.phone), href: telHref },
-  { label: 'WhatsApp', value: show(pub.whatsapp), href: waHref, newTab: true },
+  { label: 'Publisher', value: pub.legal_entity },
+  { label: 'Address', value: pub.address },
+  { label: 'Email', value: pub.email, href: `mailto:${pub.email}` },
+  { label: 'Phone', value: pub.phone, href: telHref },
+  { label: 'Related business', value: 'evchandigarh.com (prices & booking)', href: pub.related_site, rel: SALES_REL },
 ];
 
-// Organization + WebSite JSON-LD — only emit fields that are real (not placeholders).
-const org: Record<string, unknown> = { '@type': 'Organization', name: pub.name, url: site };
-if (!ph(pub.legal_entity)) org.legalName = pub.legal_entity;
-if (!ph(pub.address)) org.address = pub.address;
-if (!ph(pub.phone)) org.telephone = pub.phone;
 const jsonld = {
   '@context': 'https://schema.org',
-  '@graph': [org, { '@type': 'WebSite', name: 'EV Chandigarh', url: site, inLanguage: 'en-IN' }],
+  '@graph': [
+    {
+      '@type': 'Organization',
+      name: pub.name,
+      legalName: pub.legal_entity,
+      url: site,
+      email: pub.email,
+      telephone: pub.phone,
+      address: { '@type': 'PostalAddress', streetAddress: 'SCO 97, Sector 44C', addressLocality: 'Chandigarh', postalCode: '160047', addressCountry: 'IN' },
+    },
+    { '@type': 'WebSite', name: 'EV Chandigarh', url: site, inLanguage: 'en-IN' },
+  ],
 };
 ---
 <BaseLayout
   title="About — EV Chandigarh"
-  description="EV Chandigarh is an independent electric-mobility publication for the Tricity. We publish information, not inventory — and route buyers to where they can actually buy."
+  description="EV Chandigarh is a local electric-mobility guide for Chandigarh, Mohali and Panchkula, published by SellnShip Solutions Pvt. Ltd. Who we are, why the site exists, and who writes it."
   type="website"
 >
   <section class="page">
     <header class="page-head">
       <Eyebrow text="About" />
-      <h1 class="page-title disp">An independent EV publication for the Tricity</h1>
-      <p class="page-lede">We exist to answer the questions an EV buyer actually has — about the rules, the running costs and the real-world range in Chandigarh, Mohali and Panchkula — without trying to sell you the vehicle.</p>
+      <h1 class="page-title disp">A practical EV guide for the Tricity</h1>
+      <p class="page-lede">We answer the questions an EV buyer actually has — the rules, the running costs and the real-world range in Chandigarh, Mohali and Panchkula — in plain English and Hindi.</p>
     </header>
 
     <div class="page-body prose">
-      <p>Most "EV" pages you'll find for this region are showrooms in disguise: the advice bends toward whatever pays the most. EV Chandigarh is built the other way round. We start from your commute, your budget and the law as it applies on the ground, and we make our money by being trusted — not by closing a sale.</p>
+      <h2>Why this site exists</h2>
+      <p>Most EV information for this region is either national and generic, or written to sell a particular scooter. Riders here need local answers: whether a low-speed scooter really needs a licence in Chandigarh, what a charge costs on the UT and PSPCL tariffs, and how far a battery really goes on Tricity roads in July. EV Chandigarh exists to answer those questions with sourced numbers and to keep them up to date.</p>
+      <p>We cover the whole category — scooters, motorcycles, cars, charging, rules and running costs — and we name specific models only as examples of their class.</p>
 
-      <p>That means a hard line: <strong>we don't sell vehicles, quote prices or take bookings here.</strong> When you're ready to buy, we point you to where you can — our commerce partner at <a href="https://evchandigarh.com" rel="noopener">evchandigarh.com</a> and a WhatsApp line — and our editorial stays neutral.</p>
-
-      <hr />
-
-      <h2>The organisation</h2>
-      <p>EV Chandigarh is published by the team below. The details here feed our contact options and the Organization record search engines read.</p>
+      <h2>Who publishes it</h2>
+      <p>EV Chandigarh is published by <strong>SellnShip Solutions Private Limited</strong>, {pub.address}.</p>
+      <p class="about-disclosure"><strong>Disclosure:</strong> {t('disclosure.group')} No vehicles are sold, priced or booked on this site. When you're ready to buy, the <a href={pub.related_site} rel={SALES_REL}>evchandigarh.com</a> showroom and its WhatsApp line handle prices, test rides and bookings. Our <a href="/editorial-policy">editorial policy</a> explains how we keep the explaining separate from the selling.</p>
     </div>
 
     <dl class="orginfo">
       {info.map((row) => (
         <div class="orginfo-row">
           <dt class="mono">{row.label}</dt>
-          <dd>{row.href && row.value !== '—'
-            ? <a href={row.href} target={row.newTab ? '_blank' : undefined} rel={row.newTab ? 'noopener' : undefined} aria-label={row.newTab ? t('cta.whatsappAria') : undefined}>{row.value}</a>
+          <dd>{row.href
+            ? <a href={row.href} target={row.newTab ? '_blank' : undefined} rel={row.rel}>{row.value}</a>
             : row.value}</dd>
         </div>
       ))}
@@ -73,23 +73,28 @@ const jsonld = {
     <Divider style="margin:48px 0 40px;" />
 
     <div class="page-body prose">
-      <h2>The team</h2>
-      <p>Every article is written and reviewed by named people — that accountability is the point.</p>
+      <h2>The editorial team</h2>
+      <p>Every article is written and reviewed by a named person, and shows when it was published and last updated. That accountability is the point.</p>
     </div>
     <ul class="team">
       {authors.authors.map((a) => (
         <li class="team-member">
-          <p class="tm-name disp">{a.name}</p>
+          <p class="tm-name disp"><a href={`/authors/${a.id}`}>{a.name}</a></p>
           <p class="tm-role mono">{a.role}</p>
           <p class="tm-bio">{a.bio}</p>
         </li>
       ))}
     </ul>
 
-    {hasPlaceholders && (
-      <p class="page-note mono">Some details above are placeholders until the team and registration information are finalised.</p>
-    )}
+    <div class="page-body prose" style="margin-top:40px;">
+      <p>Questions, corrections or topic ideas: <a href={`mailto:${pub.email}`}>{pub.email}</a>, or see the <a href="/contact">contact page</a>. For prices and bookings, message the <a href={waHref} target="_blank" rel={SALES_REL}>WhatsApp line</a> run by evchandigarh.com.</p>
+    </div>
   </section>
 
   <script type="application/ld+json" set:html={JSON.stringify(jsonld)} />
 </BaseLayout>
+
+<style>
+  .tm-name a { color: inherit; text-decoration: none; border-bottom: 1px solid var(--grid); }
+  .tm-name a:hover { color: var(--charge); }
+</style>

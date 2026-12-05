@@ -10,7 +10,7 @@
  * Copy + the calculator link localise to the page language (en / hi).
  */
 import Button from './Button.astro';
-import { getLangFromUrl, useTranslations, localizePath, whatsappHref } from '../i18n';
+import { getLangFromUrl, useTranslations, localizePath, whatsappHref, SALES_REL } from '../i18n';
 
 interface Props {
   calculator?: string;
@@ -33,14 +33,16 @@ const waHref = whatsappHref(lang);
   <h2 class="disp">{heading}</h2>
   <p>{t('cta.body')}</p>
   <div class="row">
-    <Button variant="light" href="https://evchandigarh.com" rel="noopener" arrow data-cta="prices">{t('cta.prices')}</Button>
-    <Button variant="wa" href={waHref} target="_blank" rel="noopener" aria-label={t('cta.whatsappAria')} arrow data-cta="whatsapp">{t('cta.whatsapp')}</Button>
+    <Button variant="light" href="https://evchandigarh.com" rel={SALES_REL} arrow data-cta="prices">{t('cta.prices')}</Button>
+    <Button variant="wa" href={waHref} target="_blank" rel={SALES_REL} aria-label={t('cta.whatsappAria')} arrow data-cta="whatsapp">{t('cta.whatsapp')}</Button>
     <Button variant="wa" href={calculator} arrow data-cta="calculator">{t('cta.calculator')}</Button>
   </div>
+  <p class="cta-disclosure">{t('disclosure.group')}</p>
 </aside>
 
 <style>
   .ctablock { margin-top: clamp(48px, 8vw, 80px); }
   .ctablock h2 { font-size: clamp(1.5rem, 3vw, 2.2rem); }
   .ctablock p { font-size: 1rem; }
+  .ctablock .cta-disclosure { position: relative; margin-top: 22px; font-size: .82rem; line-height: 1.5; opacity: .8; }
 </style>

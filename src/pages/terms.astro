@@ -1,0 +1,41 @@
+---
+import LegalPage from '../components/LegalPage.astro';
+import { authors } from '../data/types';
+const pub = authors.publisher;
+---
+<LegalPage
+  title="Terms of use — EV Chandigarh"
+  description="The plain-language terms for using evchandigarh.in: what the site is, how you may use our content, links to other sites, and the limits of our responsibility."
+  eyebrow="Terms of use"
+  heading="The terms, in plain language"
+  lede="By using evchandigarh.in you agree to these terms. They're short, and we've tried to keep them readable."
+  updatedLabel="Last updated: 5 December 2026"
+>
+  <h2>Who runs this site</h2>
+  <p>www.evchandigarh.in ("EV Chandigarh") is published by SellnShip Solutions Private Limited, {pub.address}. Contact: <a href={`mailto:${pub.email}`}>{pub.email}</a>.</p>
+
+  <h2>What the site is</h2>
+  <p>EV Chandigarh publishes general information about electric vehicles in Chandigarh, Mohali and Panchkula: guides, comparisons, news explainers and calculators. Nothing is sold on this site. It is not professional, legal, financial or technical advice. Please read our <a href="/disclaimer">disclaimer</a> before relying on any figure or rule we describe.</p>
+
+  <h2>Using our content</h2>
+  <ul>
+    <li>You're welcome to read, share links to, and quote short extracts from our articles with a link back to the original page.</li>
+    <li>Please don't copy whole articles, images or calculators, republish them, or use them commercially without our written permission.</li>
+    <li>Text, images, data tables and site design are owned by SellnShip Solutions Private Limited unless stated otherwise.</li>
+  </ul>
+
+  <h2>Links to other sites</h2>
+  <p>We link to official sources, manufacturers and other useful sites. We don't control those sites and aren't responsible for their content or practices. Links to evchandigarh.com (prices and booking) and our WhatsApp line go to a related business in the same group as this site; any purchase you make there is governed by that business's own terms.</p>
+
+  <h2>Acceptable use</h2>
+  <p>Don't use this site in a way that breaks the law, harms the site or its visitors, or tries to get around its security (for example, scraping at a scale that degrades the service, or attempting to access areas that aren't public).</p>
+
+  <h2>Our responsibility</h2>
+  <p>We work hard to keep information accurate and current, but we provide the site "as is", without guarantees that it is complete, error-free or always available. To the extent the law allows, we aren't liable for losses arising from your use of, or reliance on, the site. Nothing in these terms limits rights you have that can't be limited by law.</p>
+
+  <h2>Privacy</h2>
+  <p>How we handle personal data is explained in our <a href="/privacy-policy">privacy policy</a>.</p>
+
+  <h2>Changes and governing law</h2>
+  <p>We may update these terms; the date at the top shows when they last changed. These terms are governed by the laws of India, and the courts at Chandigarh have jurisdiction over any dispute.</p>
+</LegalPage>

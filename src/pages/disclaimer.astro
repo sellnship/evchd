@@ -1,0 +1,31 @@
+---
+import LegalPage from '../components/LegalPage.astro';
+import { authors } from '../data/types';
+const pub = authors.publisher;
+---
+<LegalPage
+  title="Disclaimer — EV Chandigarh"
+  description="Costs, ranges, tariffs and rules on EV Chandigarh are indicative. Verify with the RTO, the manufacturer and official sources before you buy or ride."
+  eyebrow="Disclaimer"
+  heading="Indicative figures — please verify"
+  lede="We research carefully and cite sources, but rules, prices and specs change. Treat what you read here as a well-informed starting point, not a final answer."
+  updatedLabel="Last updated: 5 December 2026"
+>
+  <h2>Figures are indicative</h2>
+  <p>Running costs, charging costs, electricity tariffs, ranges, battery life, prices, subsidies and savings shown on this site, including the results of our calculators, are estimates. They depend on your vehicle, riding style, load, weather, tariff slab and many other factors. Real-world results will differ.</p>
+
+  <h2>Rules change — check the official source</h2>
+  <p>Our explanations of licence, registration, road-tax, insurance and safety rules are a plain-language summary, not legal advice. Before you buy or ride, please confirm the rules that apply to you with the relevant RTO or State Transport Department, the manufacturer or dealer, your insurer, and official notifications from the Government of India and the Chandigarh, Punjab and Haryana administrations.</p>
+
+  <h2>Vehicle specifications</h2>
+  <p>Specifications, variants and prices come from manufacturers and public sources and can change without notice. Always confirm the exact specification (for example, top speed and motor power for low-speed, licence-free scooters) on the vehicle's certification documents before buying.</p>
+
+  <h2>Related business</h2>
+  <p>EV Chandigarh is published by SellnShip Solutions Pvt. Ltd. Links to evchandigarh.com (prices &amp; booking) and our WhatsApp line go to a related business in the same group. We name specific models only as examples of their class. Our <a href="/editorial-policy">editorial policy</a> explains how we keep explanations separate from sales.</p>
+
+  <h2>No liability</h2>
+  <p>To the extent the law allows, SellnShip Solutions Private Limited is not liable for any loss or damage arising from reliance on information on this site. See our <a href="/terms">terms of use</a> for details.</p>
+
+  <h2>Found an error?</h2>
+  <p>Tell us at <a href={`mailto:${pub.email}`}>{pub.email}</a> with the page and the specific claim, and we'll check it against the source and correct it.</p>
+</LegalPage>
