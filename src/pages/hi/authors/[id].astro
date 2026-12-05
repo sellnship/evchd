@@ -1,0 +1,9 @@
+---
+import AuthorPage from '../../../components/AuthorPage.astro';
+import { authors } from '../../../data/types';
+export function getStaticPaths() {
+  return authors.authors.map((author) => ({ params: { id: author.id }, props: { author } }));
+}
+const { author } = Astro.props;
+---
+<AuthorPage author={author} lang="hi" />

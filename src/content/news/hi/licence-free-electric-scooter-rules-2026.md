@@ -7,7 +7,7 @@ heroImage: "/images/escooter-licence-hero.webp"
 author: "rajinder-singh"
 reviewedBy: "rajinder-singh"
 datePublished: 2026-06-15
-dateModified: 2026-06-15
+dateModified: 2026-12-05
 tags: ["rules", "licence", "RTO", "registration", "CMVR"]
 draft: false
 ---
@@ -27,6 +27,22 @@ CMVR central law है और Chandigarh (UT), Mohali (Punjab) तथा Panchk
 - छूट **2026 में बरक़रार** है: न licence, न RTO, न road tax, न plate — *अगर* दोनों ≤25 km/h और ≤250W पूरे हों।
 - dealer की spec sheet पर continuous motor wattage लें; 25 km/h का scooter जिसमें >250W motor हो, registrable vehicle है।
 - exempt scooter पर insurance legally ज़रूरी नहीं, पर voluntary cover लेना समझदारी है — और इस पर भी, छूट की तरह, current position local RTO से confirm करें।
+
+## ख़रीदने से पहले scooter कैसे जाँचें
+
+छूट गाड़ी पर लागू होती है, showroom के बताए description पर नहीं — इसलिए brochure के बजाय काग़ज़ जाँचें:
+
+1. **Continuous motor rating।** Motor की continuous (rated) power लिखित में माँगें। अगर "250W" असल में peak या "max" rating निकले, तो वो नहीं गिनी जाती।
+2. **Certification।** Licence-free के नाम से बिकने वाले low-speed models के साथ किसी मान्यता-प्राप्त testing agency का certification होना चाहिए जो low-speed category की पुष्टि करे। उसे देखें, और उसकी copy अपने invoice के साथ रखें।
+3. **असली speed check।** समतल सड़क पर scooter 25 km/h से ऊपर नहीं जाना चाहिए। अगर जाता है, तो हो सकता है controller tune किया गया हो और छूट लागू न रहे।
+
+## Modification से छूट ख़त्म हो जाती है
+
+कुछ seller और mechanic ज़्यादा speed के लिए low-speed scooter का controller "unlock" करने या बड़ी motor लगाने की पेशकश करते हैं। Scooter जैसे ही 25 km/h या 250W से ऊपर जाता है, वो छूट में नहीं रहता। तब आप क़ानून की नज़र में एक unregistered motor vehicle चला रहे होंगे — बिना उस licence और insurance के जो उसके साथ ज़रूरी हैं। ज़्यादा speed चाहिए, तो exempt scooter को modify करने के बजाय registered EV ख़रीदें।
+
+## Low-speed class किसके लिए सही है
+
+25 km/h की सीमा छोटी शहरी राइड्स के लिए ठीक है: sector-से-sector commute, school और college आना-जाना, बाज़ार के काम, और 16 साल या उससे बड़े वो राइडर जिनके पास licence नहीं है। तेज़ रफ़्तार वाली बड़ी सड़कों पर लंबी दूरी के लिए यह कम सही है — वहाँ registered EV ज़्यादा सुरक्षित है। छूट हो या न हो, आप बाक़ी traffic के साथ ही सड़क पर हैं, इसलिए सावधानी से चलाएँ और helmet पहनें। अगर आपकी रोज़ की राइड में अक्सर तेज़ सड़कें या लंबी दूरी शामिल है, तो registered EV का खर्चा भी देखें: licence और registration एक बार का काम है, और ज़्यादा speed आपके commute के लिए बेहतर हो सकती है।
 
 ## स्रोत
 

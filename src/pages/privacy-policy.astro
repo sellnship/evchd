@@ -1,0 +1,68 @@
+---
+import LegalPage from '../components/LegalPage.astro';
+import { authors } from '../data/types';
+const pub = authors.publisher;
+---
+<LegalPage
+  title="Privacy policy — EV Chandigarh"
+  description="What data EV Chandigarh collects, why, how long we keep it, the cookies and advertising partners we use, and your rights under India's Digital Personal Data Protection Act, 2023."
+  eyebrow="Privacy policy"
+  heading="Your data, plainly explained"
+  lede="This policy explains what information we collect when you use evchandigarh.in, why we collect it, who we share it with, and the choices and rights you have."
+  updatedLabel="Last updated: 5 December 2026"
+>
+  <h2>Who we are</h2>
+  <p>EV Chandigarh (www.evchandigarh.in) is published by <strong>SellnShip Solutions Private Limited</strong>, {pub.address} ("we", "us"). For the purposes of India's Digital Personal Data Protection Act, 2023 (the "DPDP Act"), we are the Data Fiduciary for personal data collected through this website. You can reach us about anything in this policy at <a href={`mailto:${pub.email}`}>{pub.email}</a>.</p>
+
+  <h2>What we collect</h2>
+  <p><strong>Information collected automatically.</strong> When you visit, our analytics tool (Google Analytics 4) uses cookies and similar technologies to record how the site is used: pages viewed, time on page, approximate location (city level, derived from your IP address), device and browser type, and the page that referred you. Our hosting and network providers (Vercel and Cloudflare) also keep short-lived technical logs, including IP addresses, to deliver the site securely and prevent abuse.</p>
+  <p><strong>Information you choose to send us.</strong> If you email us or message us on WhatsApp, we receive your name (if you give it), your email address or phone number, and whatever you write. Our WhatsApp line is operated by evchandigarh.com, a related business in the same group as this site. Messages sent there are handled by that business to answer your question about prices, availability or test rides.</p>
+  <p><strong>What we don't collect.</strong> There are no accounts, logins, payment forms or comment systems on this site. We don't ask for, and don't want, sensitive information such as financial or government ID details.</p>
+
+  <h2>Why we use it</h2>
+  <ul>
+    <li>To understand which guides are useful and improve the site (analytics).</li>
+    <li>To reply to questions, corrections and topic suggestions you send us.</li>
+    <li>To keep the site secure and working properly.</li>
+    <li>If and when ads are shown on this site, to serve and measure them, as described below.</li>
+  </ul>
+  <p>We process personal data on the basis of your consent (for example, when you choose to contact us or accept cookies) and for legitimate uses permitted under the DPDP Act, such as keeping the site secure. We do not sell your personal data.</p>
+
+  <h2>Cookies and advertising</h2>
+  <p>We use cookies for analytics, and we may show ads served by Google AdSense. When ads are shown:</p>
+  <ul>
+    <li>Third-party vendors, including Google, use cookies to serve ads based on your prior visits to this website and other websites.</li>
+    <li>Google's use of advertising cookies enables it and its partners to serve ads to you based on your visits to this site and/or other sites on the internet.</li>
+    <li>You can opt out of personalised advertising by visiting Google's <a href="https://adssettings.google.com" rel="noopener" target="_blank">Ads Settings</a>. You can also opt out of some other third-party vendors' use of cookies for personalised advertising at <a href="https://www.aboutads.info" rel="noopener" target="_blank">www.aboutads.info</a>.</li>
+  </ul>
+  <p>For more on how Google uses data from sites that use its services, see <a href="https://policies.google.com/technologies/partner-sites" rel="noopener" target="_blank">How Google uses information from sites or apps that use our services</a>. You can also block or delete cookies in your browser settings; the site will still work, but analytics and ad personalisation will be limited.</p>
+
+  <h2>Who we share it with</h2>
+  <p>We share data only with service providers who help us run the site, under their own privacy terms: Google (analytics and advertising), Vercel (hosting), Cloudflare (network and email), and Meta (WhatsApp, if you message us). Messages you send to our WhatsApp line go to evchandigarh.com, the related business that operates it. We may also disclose information if the law requires it.</p>
+
+  <h2>How long we keep it</h2>
+  <ul>
+    <li><strong>Analytics data:</strong> kept in Google Analytics for no longer than 14 months, then deleted automatically.</li>
+    <li><strong>Emails and messages:</strong> kept for as long as needed to deal with your query, and deleted within 24 months of our last exchange unless the law requires us to keep them longer.</li>
+    <li><strong>Server and security logs:</strong> kept by our hosting providers for short periods, typically days to weeks.</li>
+  </ul>
+
+  <h2>Your rights</h2>
+  <p>Under the DPDP Act you have the right to:</p>
+  <ul>
+    <li>ask for a summary of the personal data we hold about you and how it's processed;</li>
+    <li>ask us to correct, complete, update or erase it;</li>
+    <li>withdraw consent you've given, at any time (this doesn't affect processing already done);</li>
+    <li>have a grievance addressed, and nominate someone to exercise these rights on your behalf.</li>
+  </ul>
+  <p>To make a request, email <a href={`mailto:${pub.email}`}>{pub.email}</a> with the subject "Privacy request". We will respond within 30 days. If you're not satisfied with our response, you can complain to the Data Protection Board of India.</p>
+
+  <h2>Grievance officer</h2>
+  <p>Rajinder Singh, Grievance Officer, SellnShip Solutions Private Limited, {pub.address}. Email: <a href={`mailto:${pub.email}`}>{pub.email}</a>.</p>
+
+  <h2>Children</h2>
+  <p>This site is meant for adults researching electric vehicles. We don't knowingly collect personal data from anyone under 18. If you believe a child has sent us personal data, contact us and we'll delete it.</p>
+
+  <h2>Changes to this policy</h2>
+  <p>If we change this policy, we'll update the date at the top of this page. Significant changes will also be noted on this page.</p>
+</LegalPage>

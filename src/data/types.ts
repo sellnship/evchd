@@ -184,6 +184,10 @@ export interface Author {
   bio: string;
   expertise: string[];
   photo: string;
+  /** Optional Hindi bio for /hi/authors/<id>; falls back to `bio`. */
+  bio_hi?: string;
+  role_hi?: string;
+  expertise_hi?: string[];
 }
 
 export interface Publisher {
@@ -194,6 +198,8 @@ export interface Publisher {
   whatsapp: string;
   hours: string;
   note: string;
+  email: string;
+  related_site: string;
 }
 
 export interface AuthorsData {

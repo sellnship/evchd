@@ -9,6 +9,7 @@
 import '../styles/global.css';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
+import CookieNotice from '../components/CookieNotice.astro';
 import { getLangFromUrl, useTranslations, localizePath, toEnPath } from '../i18n';
 import { resolveCounterpart } from '../lib/counterpart';
 import { authors } from '../data/types';
@@ -24,6 +25,8 @@ interface Props {
   datePublished?: string;
   dateModified?: string;
   type?: string;
+  /** Keep a page out of the index (e.g. an empty hub). */
+  noindex?: boolean;
 }
 
 const {
@@ -35,6 +38,7 @@ const {
   datePublished,
   dateModified,
   type = 'article',
+  noindex = false,
 } = Astro.props;
 
 const site = 'https://www.evchandigarh.in';
@@ -63,6 +67,9 @@ const hiAltHref = lang === 'hi' ? canonical : counterpart.exists ? counterHref :
 const xDefaultHref = enAltHref ?? canonical;
 const rssHref = `${site}${lang === 'hi' ? '/hi/rss.xml' : '/rss.xml'}`;
 
+const authorRec = authors.authors.find((a) => a.name === author);
+const authorUrl = authorRec ? new URL(localizePath(`/authors/${authorRec.id}`, lang), site).href : undefined;
+
 // Article structured data — only emitted for article pages that carry a date,
 // so we never ship an invalid Article block (e.g. on the home page).
 const articleSchema =
@@ -76,10 +83,11 @@ const articleSchema =
         inLanguage: inLanguage,
         datePublished: datePublished,
         dateModified: dateModified ?? datePublished,
-        author: { '@type': 'Person', name: author },
+        author: { '@type': 'Person', name: author, url: authorUrl },
         publisher: {
           '@type': 'Organization',
           name: 'EV Chandigarh',
+          legalName: 'SellnShip Solutions Private Limited',
           url: site,
           logo,
         },
@@ -96,6 +104,7 @@ const org: Record<string, unknown> = { '@type': 'Organization', name: pub.name, 
 if (!isPlaceholder(pub.legal_entity)) org.legalName = pub.legal_entity;
 if (!isPlaceholder(pub.address)) org.address = pub.address;
 if (!isPlaceholder(pub.phone)) org.telephone = pub.phone;
+if (pub.email) org.email = pub.email;
 const siteGraph = isHome
   ? {
       '@context': 'https://schema.org',
@@ -111,6 +120,7 @@ const segs = enPath.split('/').filter(Boolean);
 const SECTION_KEYS: Record<string, string> = {
   guides: 'nav.guides', compare: 'nav.compare', news: 'nav.news', glossary: 'nav.glossary',
   calculators: 'nav.calculators', about: 'nav.about', contact: 'nav.contact', 'editorial-policy': 'nav.editorial',
+  blog: 'nav.blog', 'privacy-policy': 'nav.privacy', terms: 'nav.terms', disclaimer: 'nav.disclaimer', authors: 'nav.authors',
 };
 const titleCase = (s: string) => s.replace(/-/g, ' ').replace(/\b\w/g, (c) => c.toUpperCase());
 const crumbItems = segs.map((seg, i) => {
@@ -147,6 +157,9 @@ const breadcrumb = segs.length
       gtag('config', 'G-7VY1D2BK58');
     </script>
 
+    <!-- Google AdSense (site verification / auto-ads loader). No ad units are placed. -->
+    <script is:inline async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3407117334439500" crossorigin="anonymous"></script>
+
     <title>{seoTitle || title}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
@@ -165,7 +178,7 @@ const breadcrumb = segs.length
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
 
     <!-- Discover-critical: enables the large-image card in Discover (+CTR) -->
-    <meta name="robots" content="max-image-preview:large, index, follow" />
+    <meta name="robots" content={noindex ? 'noindex, follow' : 'max-image-preview:large, index, follow'} />
 
     <!-- Fonts: Google Fonts, display=swap (non-render-blocking) -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -240,5 +253,6 @@ const breadcrumb = segs.length
       <slot />
     </main>
     <Footer />
+    <CookieNotice />
   </body>
 </html>

@@ -6,7 +6,7 @@ import Button from '../components/Button.astro';
 import HubCard from '../components/HubCard.astro';
 import FeaturedCard from '../components/FeaturedCard.astro';
 import { localFacts } from '../data/types';
-import { whatsappHref, useTranslations } from '../i18n';
+import { whatsappHref, useTranslations, SALES_REL } from '../i18n';
 
 // Canonical, language-correct WhatsApp deep link (English homepage).
 const waHref = whatsappHref('en');
@@ -53,8 +53,8 @@ const hubs = [
 ---
 
 <BaseLayout
-  title="EV Chandigarh — The Tricity's independent guide to going electric"
-  description="Independent, local electric-mobility guidance for Chandigarh, Mohali and Panchkula. Real numbers, honest comparisons, no sales pitch."
+  title="EV Chandigarh — The Tricity's practical guide to going electric"
+  description="Practical, local electric-mobility guidance for Chandigarh, Mohali and Panchkula. Real numbers, honest comparisons, no sales pitch."
   type="website"
 >
   <!-- HERO: three.js grid on desktop; CSS-only concrete grid on mobile/no-WebGL -->
@@ -63,8 +63,8 @@ const hubs = [
     <div class="wrap hero-inner">
       <span class="hint hint--desktop">Move your cursor — <b>energise the grid</b></span>
       <span class="hint hint--mobile">The Tricity EV grid</span>
-      <h1 class="reveal">The Tricity's <span class="em">independent</span> guide to going electric.</h1>
-      <p class="lede reveal">Real local numbers, honest comparisons, and clear guides for life with an EV across Chandigarh, Mohali and Panchkula. We answer the questions — we don't sell the vehicles.</p>
+      <h1 class="reveal">The Tricity's <span class="em">practical</span> guide to going electric.</h1>
+      <p class="lede reveal">Real local numbers, honest comparisons, and clear guides for life with an EV across Chandigarh, Mohali and Panchkula. We answer the questions — nothing is sold on this site.</p>
       <div class="cta-row reveal">
         <Button variant="solid" href="/guides" arrow>Browse the guides</Button>
         <Button variant="ghost" href="/editorial-policy">How we work →</Button>
@@ -140,11 +140,12 @@ const hubs = [
       <div class="cta-card">
         <div class="glow"></div>
         <h2 class="reveal">Done reading? Ready to buy?</h2>
-        <p class="reveal">We don't sell here — but we know who does. Get current prices, book a test ride, or ask us anything on WhatsApp.</p>
+        <p class="reveal">Nothing is sold on this site. For current prices, a test ride or a quick question, evchandigarh.com and our WhatsApp line can help.</p>
         <div class="row reveal">
-          <Button variant="light" href="https://evchandigarh.com" arrow>See prices &amp; book on evchandigarh.com</Button>
-          <Button variant="wa" href={waHref} target="_blank" rel="noopener" aria-label={t('cta.whatsappAria')} arrow>Ask on WhatsApp</Button>
+          <Button variant="light" href="https://evchandigarh.com" rel={SALES_REL} arrow>See prices &amp; book on evchandigarh.com</Button>
+          <Button variant="wa" href={waHref} target="_blank" rel={SALES_REL} aria-label={t('cta.whatsappAria')} arrow>Ask on WhatsApp</Button>
         </div>
+        <p class="reveal cta-disclosure" style="position:relative;margin-top:22px;font-size:.82rem;line-height:1.5;opacity:.8;">{t('disclosure.group')}</p>
       </div>
     </div>
   </section>

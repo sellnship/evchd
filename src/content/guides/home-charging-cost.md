@@ -6,7 +6,7 @@ heroImage: "/images/home-charging-cost-hero.webp"
 author: "rajinder-singh"
 reviewedBy: "rajinder-singh"
 datePublished: 2026-06-08
-dateModified: 2026-06-13
+dateModified: 2026-12-05
 tags: ["charging", "running cost", "electricity tariff", "Chandigarh", "Mohali"]
 draft: false
 ---
@@ -53,6 +53,12 @@ Ride 30 km a day, every day:
 - **Petrol:** \~₹60–90/day → **₹1,800–2,700 a month**
 
 Even at the conservative end, that's well over a thousand rupees a month back in your pocket — before you count oil changes, servicing and the price of the fuel itself rising.
+
+## A quick checklist before you plug in
+
+- Use a properly earthed wall socket, not a multi-plug extension board.
+- Charge in a dry, ventilated spot, away from anything flammable.
+- Check your last few bills: if your household sits near a slab boundary, plan on ~₹5/unit for the scooter's extra units.
 
 ## The bottom line
 

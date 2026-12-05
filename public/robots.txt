@@ -1,5 +1,8 @@
-# www.evchandigarh.in — allow all crawlers
+# www.evchandigarh.in — allow all crawlers (including Google's AdSense crawler)
 User-agent: *
+Allow: /
+
+User-agent: Mediapartners-Google
 Allow: /
 
 Sitemap: https://www.evchandigarh.in/sitemap-index.xml

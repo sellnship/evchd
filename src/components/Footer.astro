@@ -5,21 +5,30 @@ import { getLangFromUrl, useTranslations, localizePath } from '../i18n';
 
 const lang = getLangFromUrl(Astro.url);
 const t = useTranslations(lang);
+const L = (links: { key: string; href: string }[]) =>
+  links.map((l) => ({ label: t(l.key as any), href: localizePath(l.href, lang) }));
 
-const sections = [
+const sections = L([
   { key: 'nav.guides', href: '/guides' },
+  { key: 'nav.blog', href: '/blog' },
   { key: 'nav.compare', href: '/compare' },
   { key: 'nav.calculators', href: '/calculators' },
   { key: 'nav.news', href: '/news' },
-].map((l) => ({ label: t(l.key as any), href: localizePath(l.href, lang) }));
+]);
 
-const publication = [
+const publication = L([
   { key: 'nav.about', href: '/about' },
   { key: 'nav.editorial', href: '/editorial-policy' },
   { key: 'nav.contact', href: '/contact' },
-].map((l) => ({ label: t(l.key as any), href: localizePath(l.href, lang) }));
+]);
 // RSS sits outside the i18n label set (its href is language-specific).
 publication.push({ label: 'RSS', href: lang === 'hi' ? '/hi/rss.xml' : '/rss.xml' });
+
+const legal = L([
+  { key: 'nav.privacy', href: '/privacy-policy' },
+  { key: 'nav.terms', href: '/terms' },
+  { key: 'nav.disclaimer', href: '/disclaimer' },
+]);
 
 const year = new Date().getFullYear();
 const bottom = t('footer.bottom').replace('{year}', String(year));
@@ -34,9 +43,16 @@ const bottom = t('footer.bottom').replace('{year}', String(year));
       <nav class="foot-cols" aria-label={t('a11y.footer')}>
         <div>{sections.map((l) => <a href={l.href}>{l.label}</a>)}</div>
         <div>{publication.map((l) => <a href={l.href}>{l.label}</a>)}</div>
+        <div>{legal.map((l) => <a href={l.href}>{l.label}</a>)}</div>
       </nav>
     </div>
     <Divider style="margin-top:40px;" />
+    <p class="foot-disclosure">{t('disclosure.group')}</p>
     <div class="foot-bottom">{bottom}</div>
   </div>
 </footer>
+
+<style>
+  .foot-disclosure { margin-top: 28px; max-width: 72ch; font-size: .86rem; line-height: 1.55; color: rgba(233, 230, 223, 0.66); }
+  footer :global(.foot-bottom) { margin-top: 18px; }
+</style>

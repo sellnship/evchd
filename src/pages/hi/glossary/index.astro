@@ -13,6 +13,7 @@ const entries = (await getCollection('glossary', ({ data }) => !data.draft && da
   title="शब्दावली — EV Chandigarh"
   description="EV से जुड़े ज़रूरी शब्द — kWh, रेंज, low-speed छूट, स्लैब — आसान हिंदी में समझाए गए।"
   type="website"
+  noindex={entries.length === 0}
 >
   <section class="listing wrap">
     <header class="listing-head">

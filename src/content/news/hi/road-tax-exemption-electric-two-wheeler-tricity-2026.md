@@ -7,7 +7,7 @@ heroImage: "/images/sector-road.webp"
 author: "rajinder-singh"
 reviewedBy: "rajinder-singh"
 datePublished: 2026-06-14
-dateModified: 2026-06-14
+dateModified: 2026-12-05
 tags: ["policy", "road tax", "registration", "Chandigarh", "Punjab"]
 draft: false
 ---
@@ -27,6 +27,22 @@ draft: false
 - **Licence-free (≤25 km/h, ≤250W) ले रहे हैं:** आप पहले से ₹0 road tax देते हैं और registration से बचते हैं — 2026 की छूट से आपका हिसाब नहीं बदलता।
 - **Registered/तेज़ EV ले रहे हैं:** 100% road-tax छूट असली बचत है — RTO से confirm करें।
 - **दोनों हाल में:** किसी scooter को licence-free मानने से पहले dealer की spec sheet पर motor ≤250W (continuous) और top speed ≤25 km/h confirm करें।
+
+## अगर आप registered EV ख़रीद रहे हैं
+
+Road-tax छूट on-road price की सिर्फ़ एक लाइन है, पूरा हिसाब नहीं। Registered electric two-wheeler RTO से होकर जाता है, उस पर number plate लगती है और valid motor insurance चाहिए (third-party cover ज़रूरी है)। Quotes की तुलना करते समय:
+
+- **On-road breakup लिखित में माँगें।** उसमें ex-showroom price, insurance, registration से जुड़े charges और road tax अलग-अलग लिखे हों, और Chandigarh व Mohali में road tax ₹0 दिखे।
+- **Registration की तारीख़ पर कौन-सी छूट लागू है, जाँचें।** EV incentives notifications से तय होते हैं जो बदल सकते हैं। पुराने quote पर भरोसा करने के बजाय अपने RTO या state transport department की website से पुष्टि करें।
+- **एक जैसी चीज़ों की तुलना करें।** दो dealers के "on-road" figures में अलग insurance cover और accessories हो सकते हैं। कौन-सा deal सस्ता है, यह तय करने से पहले सारे हिस्से मिलाकर देखें।
+
+## Panchkula के ख़रीदार
+
+Panchkula, Haryana के transport department के तहत आता है, और वहाँ EVs के लिए नियम Chandigarh या Punjab वाला ही instrument नहीं है। अगर आप Panchkula में रहते हैं या वहाँ गाड़ी register करवाएँगे, तो ₹0 figure पर भरोसा करने से पहले Panchkula RTO से road tax की मौजूदा स्थिति पक्की करें।
+
+## Low-speed वाली बात क्यों ज़रूरी है
+
+Road-tax छूट को अक्सर sales pitch में "अभी ख़रीदो" की वजह बताया जाता है। Licence-free scooter के लिए यह pitch खोखला है: वहाँ खोने के लिए बचत थी ही नहीं, क्योंकि exempt scooter register ही नहीं होते। Low-speed scooter को range, battery type, build और after-sales support पर परखें।
 
 ## स्रोत
 

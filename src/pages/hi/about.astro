@@ -4,54 +4,49 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import Eyebrow from '../../components/Eyebrow.astro';
 import Divider from '../../components/Divider.astro';
 import { authors } from '../../data/types';
-import { whatsappHref, useTranslations } from '../../i18n';
+import { whatsappHref, useTranslations, SALES_REL } from '../../i18n';
 
 const pub = authors.publisher;
-const ph = (s?: string) => !s || /REPLACE/i.test(s);
-const show = (s?: string) => (ph(s) ? '—' : s);
 const t = useTranslations('hi');
 const waHref = whatsappHref('hi');
-const telHref = ph(pub.phone) ? null : `tel:${pub.phone.replace(/\s+/g, '')}`;
+const telHref = `tel:${pub.phone.replace(/\s+/g, '')}`;
 
-const info: { label: string; value?: string; href?: string | null; newTab?: boolean }[] = [
+const info: { label: string; value: string; href?: string; rel?: string }[] = [
   { label: 'प्रकाशन', value: pub.name },
-  { label: 'कंपनी', value: show(pub.legal_entity) },
-  { label: 'पता', value: show(pub.address) },
-  { label: 'समय', value: show(pub.hours) },
-  { label: 'फ़ोन', value: show(pub.phone), href: telHref },
-  { label: 'WhatsApp', value: show(pub.whatsapp), href: waHref, newTab: true },
+  { label: 'प्रकाशक', value: pub.legal_entity },
+  { label: 'पता', value: pub.address },
+  { label: 'ईमेल', value: pub.email, href: `mailto:${pub.email}` },
+  { label: 'फ़ोन', value: pub.phone, href: telHref },
+  { label: 'संबंधित बिज़नेस', value: 'evchandigarh.com (कीमतें और बुकिंग)', href: pub.related_site, rel: SALES_REL },
 ];
 ---
 <BaseLayout
   title="हमारे बारे में — EV Chandigarh"
-  description="EV Chandigarh एक स्वतंत्र इलेक्ट्रिक-मोबिलिटी प्रकाशन है — Tricity के लिए। हम जानकारी देते हैं, गाड़ियाँ नहीं बेचते।"
+  description="EV Chandigarh, Chandigarh, Mohali और Panchkula के लिए एक लोकल इलेक्ट्रिक-मोबिलिटी गाइड है, जिसे SellnShip Solutions Pvt. Ltd. प्रकाशित करती है। हम कौन हैं, साइट क्यों है, और कौन लिखता है।"
   type="website"
 >
   <section class="page">
     <header class="page-head">
       <Eyebrow text="हमारे बारे में" />
-      <h1 class="page-title disp">Tricity के लिए एक स्वतंत्र EV प्रकाशन</h1>
-      <p class="page-lede">हम वो सवाल हल करते हैं जो एक EV खरीदार के मन में सच में होते हैं — Chandigarh, Mohali और Panchkula में नियम, खर्चे और असली रेंज के बारे में — बिना आपको गाड़ी बेचने की कोशिश किए।</p>
+      <h1 class="page-title disp">Tricity के लिए एक काम की EV गाइड</h1>
+      <p class="page-lede">हम वो सवाल हल करते हैं जो एक EV खरीदार के मन में सच में होते हैं — Chandigarh, Mohali और Panchkula में नियम, खर्चे और असली रेंज — आसान अंग्रेज़ी और हिंदी में।</p>
     </header>
 
     <div class="page-body prose">
-      <p>इस इलाक़े के ज़्यादातर "EV" पेज दरअसल छिपे हुए शोरूम हैं: सलाह उसी तरफ़ झुकती है जो सबसे ज़्यादा कमाई कराए। EV Chandigarh इसका उल्टा है। हम आपकी राइड, आपके बजट और ज़मीन पर लागू क़ानून से शुरू करते हैं — और भरोसे से कमाते हैं, बिक्री से नहीं।</p>
+      <h2>यह साइट क्यों है</h2>
+      <p>इस इलाक़े के लिए ज़्यादातर EV जानकारी या तो पूरे देश के हिसाब से आम होती है, या किसी ख़ास स्कूटर को बेचने के लिए लिखी जाती है। यहाँ के राइडर्स को लोकल जवाब चाहिए: क्या Chandigarh में लो-स्पीड स्कूटर के लिए लाइसेंस चाहिए, UT और PSPCL की दरों पर एक चार्ज कितने का पड़ता है, और जुलाई की गर्मी में Tricity की सड़कों पर बैटरी असल में कितना चलती है। EV Chandigarh इन सवालों के जवाब स्रोत वाले आंकड़ों के साथ देने और उन्हें ताज़ा रखने के लिए है।</p>
+      <p>हम पूरी कैटेगरी कवर करते हैं — स्कूटर, मोटरसाइकिल, कार, चार्जिंग, नियम और खर्चे — और किसी ख़ास मॉडल का नाम सिर्फ़ उसकी श्रेणी के उदाहरण के तौर पर लेते हैं।</p>
 
-      <p>इसका मतलब एक साफ़ लकीर: <strong>हम यहाँ गाड़ियाँ नहीं बेचते, न कीमत बताते हैं, न बुकिंग लेते हैं।</strong> जब आप ख़रीदने के लिए तैयार हों, हम बताते हैं कहाँ से ख़रीदें — हमारा कॉमर्स पार्टनर <a href="https://evchandigarh.com" rel="noopener">evchandigarh.com</a> और एक WhatsApp लाइन — और हमारी राय निष्पक्ष रहती है।</p>
-
-      <hr />
-
-      <h2>संस्था</h2>
-      <p>EV Chandigarh को नीचे दी गई टीम प्रकाशित करती है।</p>
+      <h2>इसे कौन प्रकाशित करता है</h2>
+      <p>EV Chandigarh को <strong>SellnShip Solutions Private Limited</strong>, {pub.address} प्रकाशित करती है।</p>
+      <p class="about-disclosure"><strong>खुलासा:</strong> {t('disclosure.group')} इस साइट पर कोई गाड़ी बेची, कीमत बताई या बुक नहीं की जाती। जब आप ख़रीदने के लिए तैयार हों, <a href={pub.related_site} rel={SALES_REL}>evchandigarh.com</a> शोरूम और उसकी WhatsApp लाइन कीमत, टेस्ट राइड और बुकिंग संभालते हैं। हमारी <a href="/hi/editorial-policy">संपादकीय नीति</a> बताती है कि हम जानकारी को बिक्री से अलग कैसे रखते हैं।</p>
     </div>
 
     <dl class="orginfo">
       {info.map((row) => (
         <div class="orginfo-row">
           <dt class="mono">{row.label}</dt>
-          <dd>{row.href && row.value !== '—'
-            ? <a href={row.href} target={row.newTab ? '_blank' : undefined} rel={row.newTab ? 'noopener' : undefined} aria-label={row.newTab ? t('cta.whatsappAria') : undefined}>{row.value}</a>
-            : row.value}</dd>
+          <dd>{row.href ? <a href={row.href} rel={row.rel}>{row.value}</a> : row.value}</dd>
         </div>
       ))}
     </dl>
@@ -59,17 +54,26 @@ const info: { label: string; value?: string; href?: string | null; newTab?: bool
     <Divider style="margin:48px 0 40px;" />
 
     <div class="page-body prose">
-      <h2>टीम</h2>
-      <p>हर लेख नाम वाले लोग लिखते और जाँचते हैं — यही जवाबदेही असली बात है।</p>
+      <h2>संपादकीय टीम</h2>
+      <p>हर लेख एक नामित व्यक्ति लिखता और जाँचता है, और उस पर प्रकाशन व आख़िरी अपडेट की तारीख़ दिखती है। यही जवाबदेही असली बात है।</p>
     </div>
     <ul class="team">
       {authors.authors.map((a) => (
         <li class="team-member">
-          <p class="tm-name disp">{a.name}</p>
-          <p class="tm-role mono">{a.role}</p>
-          <p class="tm-bio">{a.bio}</p>
+          <p class="tm-name disp"><a href={`/hi/authors/${a.id}`}>{a.name}</a></p>
+          <p class="tm-role mono">{a.role_hi ?? a.role}</p>
+          <p class="tm-bio">{a.bio_hi ?? a.bio}</p>
         </li>
       ))}
     </ul>
+
+    <div class="page-body prose" style="margin-top:40px;">
+      <p>सवाल, सुधार या विषय-सुझाव: <a href={`mailto:${pub.email}`}>{pub.email}</a>, या <a href="/hi/contact">संपर्क पेज</a> देखें। कीमत और बुकिंग के लिए evchandigarh.com की <a href={waHref} target="_blank" rel={SALES_REL}>WhatsApp लाइन</a> पर मैसेज करें।</p>
+    </div>
   </section>
 </BaseLayout>
+
+<style>
+  .tm-name a { color: inherit; text-decoration: none; border-bottom: 1px solid var(--grid); }
+  .tm-name a:hover { color: var(--charge); }
+</style>
