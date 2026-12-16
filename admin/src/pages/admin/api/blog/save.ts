@@ -3,7 +3,7 @@ export const prerender = false;
 import sharp from 'sharp';
 import { put } from '@vercel/blob';
 import { sql, logActivity } from '../../../../lib/db';
-import { getSetting } from '../../../../lib/settings';
+import { triggerRebuild } from '../../../../lib/github';
 
 const HERO_W = 1200, HERO_H = 675, WEBP_QUALITY = 82;
 
@@ -78,11 +78,11 @@ export const POST: APIRoute = async ({ request, redirect }) => {
           date_published = COALESCE(date_published, now()), updated_at = now()
         WHERE id = ${Number(articleId)}`;
       await logActivity('article.publish', { slug, lang });
-      await fireDeployHook();
+      await rebuildOrLog(`chore: rebuild to publish ${slug} (${lang})`);
     } else if (action === 'unpublish') {
       await q`UPDATE articles SET status = 'draft', updated_at = now() WHERE id = ${Number(articleId)}`;
       await logActivity('article.unpublish', { slug, lang });
-      await fireDeployHook();
+      await rebuildOrLog(`chore: rebuild to unpublish ${slug} (${lang})`);
     }
 
     return back(articleId, 'saved=1');
@@ -92,8 +92,14 @@ export const POST: APIRoute = async ({ request, redirect }) => {
   }
 };
 
-async function fireDeployHook() {
-  const hook = await getSetting('deploy_hook_url');
-  if (!hook) return; // not configured yet — publish still works, site rebuilds on next deploy
-  await fetch(hook, { method: 'POST' }).catch(() => {});
+// Publishing already succeeded in the DB by this point — a rebuild-trigger
+// failure shouldn't fail the request, but it must stay visible (an earlier
+// version of this swallowed deploy-hook failures silently, so two published
+// articles sat invisible on the live site for 10 days before anyone noticed).
+async function rebuildOrLog(message: string) {
+  try {
+    await triggerRebuild(message);
+  } catch (e: any) {
+    await logActivity('deploy.trigger_failed', { message, error: e?.message ?? String(e) });
+  }
 }

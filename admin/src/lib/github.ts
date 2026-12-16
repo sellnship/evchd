@@ -68,3 +68,29 @@ export async function dispatchBlogWorkflow(topicSlug: string): Promise<void> {
 export function actionsUrl(): string {
   return `https://github.com/${repo()}/actions/workflows/publish-blog.yml`;
 }
+
+/** Push an empty commit to main. Cloudflare Workers Builds (which serves the
+ *  public site since the Dec 2026 migration off Vercel) only rebuilds on a
+ *  push to main — there is no deploy-hook URL to POST to like Vercel had. */
+export async function triggerRebuild(message: string): Promise<void> {
+  const refRes = await gh(`/repos/${repo()}/git/ref/heads/main`);
+  if (!refRes.ok) throw new Error(`get ref: HTTP ${refRes.status} ${await refRes.text()}`);
+  const parentSha = (await refRes.json()).object.sha;
+
+  const parentCommitRes = await gh(`/repos/${repo()}/git/commits/${parentSha}`);
+  if (!parentCommitRes.ok) throw new Error(`get parent commit: HTTP ${parentCommitRes.status}`);
+  const treeSha = (await parentCommitRes.json()).tree.sha;
+
+  const commitRes = await gh(`/repos/${repo()}/git/commits`, {
+    method: 'POST',
+    body: JSON.stringify({ message, tree: treeSha, parents: [parentSha] }),
+  });
+  if (!commitRes.ok) throw new Error(`create commit: HTTP ${commitRes.status} ${await commitRes.text()}`);
+  const newSha = (await commitRes.json()).sha;
+
+  const updateRes = await gh(`/repos/${repo()}/git/refs/heads/main`, {
+    method: 'PATCH',
+    body: JSON.stringify({ sha: newSha }),
+  });
+  if (!updateRes.ok) throw new Error(`update ref: HTTP ${updateRes.status} ${await updateRes.text()}`);
+}
