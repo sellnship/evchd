@@ -332,7 +332,9 @@ const hubs = [
   /* ============ GSAP scroll motion (skipped entirely when reduced) ============ */
   if (!reduced) {
     gsap.registerPlugin(ScrollTrigger);
-    gsap.fromTo('.hero .reveal', { y: 26, opacity: 0 }, { y: 0, opacity: 1, duration: 0.9, stagger: 0.12, ease: 'power3.out', delay: 0.2 });
+    // LCP: the hero text is visible from first paint; only a small slide-in runs
+    // once GSAP loads (fading it from 0 held LCP until the JS bundle arrived).
+    gsap.fromTo('.hero .reveal', { y: 14 }, { y: 0, duration: 0.7, stagger: 0.1, ease: 'power3.out' });
     gsap.utils.toArray<HTMLElement>('.stance .reveal, .cta .reveal').forEach((el) => {
       gsap.fromTo(el, { y: 34, opacity: 0 }, { y: 0, opacity: 1, duration: 0.8, ease: 'power3.out', scrollTrigger: { trigger: el, start: 'top 85%' } });
     });

@@ -14,7 +14,11 @@ export default {
     if (ADMIN_PATH.test(url.pathname)) {
       const target = new URL(url.pathname + url.search, env.ADMIN_ORIGIN);
       const upstream = new Request(target, request);
-      return fetch(upstream, { redirect: 'manual' });
+      const res = await fetch(upstream, { redirect: 'manual' });
+      // The admin panel (and its preview links) must never be indexed.
+      const out = new Response(res.body, res);
+      out.headers.set('X-Robots-Tag', 'noindex, nofollow, noarchive');
+      return out;
     }
     return env.ASSETS.fetch(request);
   },

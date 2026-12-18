@@ -1,1 +1,32 @@
+# Sitemap alias
 /sitemap.xml /sitemap-index.xml 301
+
+# Dec 2026 content clean-up: retired and merged pages (one hop, EN + HI)
+/blog/7-everyday-benefits-of-electric-vehicles /guides/pehla-electric-scooter-guide/ 301
+/blog/7-everyday-benefits-of-electric-vehicles/ /guides/pehla-electric-scooter-guide/ 301
+/hi/blog/7-everyday-benefits-of-electric-vehicles /hi/guides/pehla-electric-scooter-guide/ 301
+/hi/blog/7-everyday-benefits-of-electric-vehicles/ /hi/guides/pehla-electric-scooter-guide/ 301
+/blog/are-electric-scooters-a-better-choice-for-women-in-tricity /guides/scooter-for-seniors-homemakers/ 301
+/blog/are-electric-scooters-a-better-choice-for-women-in-tricity/ /guides/scooter-for-seniors-homemakers/ 301
+/hi/blog/are-electric-scooters-a-better-choice-for-women-in-tricity /hi/guides/scooter-for-seniors-homemakers/ 301
+/hi/blog/are-electric-scooters-a-better-choice-for-women-in-tricity/ /hi/guides/scooter-for-seniors-homemakers/ 301
+/blog/electric-scooter-bms-explained /blog/electric-scooter-battery-safety-warning-signs/ 301
+/blog/electric-scooter-bms-explained/ /blog/electric-scooter-battery-safety-warning-signs/ 301
+/hi/blog/electric-scooter-bms-explained /hi/blog/electric-scooter-battery-safety-warning-signs/ 301
+/hi/blog/electric-scooter-bms-explained/ /hi/blog/electric-scooter-battery-safety-warning-signs/ 301
+/blog/home-ev-charging-safety-socket-plug-extension-board /guides/charging-without-a-garage/ 301
+/blog/home-ev-charging-safety-socket-plug-extension-board/ /guides/charging-without-a-garage/ 301
+/hi/blog/home-ev-charging-safety-socket-plug-extension-board /hi/guides/charging-without-a-garage/ 301
+/hi/blog/home-ev-charging-safety-socket-plug-extension-board/ /hi/guides/charging-without-a-garage/ 301
+/news/licence-free-electric-scooter-rules-2026 /guides/escooter-licence/ 301
+/news/licence-free-electric-scooter-rules-2026/ /guides/escooter-licence/ 301
+/hi/news/licence-free-electric-scooter-rules-2026 /hi/guides/escooter-licence/ 301
+/hi/news/licence-free-electric-scooter-rules-2026/ /hi/guides/escooter-licence/ 301
+/news/jerc-tariff-2025-home-charging-cost /guides/home-charging-cost/ 301
+/news/jerc-tariff-2025-home-charging-cost/ /guides/home-charging-cost/ 301
+/hi/news/jerc-tariff-2025-home-charging-cost /hi/guides/home-charging-cost/ 301
+/hi/news/jerc-tariff-2025-home-charging-cost/ /hi/guides/home-charging-cost/ 301
+/blog/electric-scooter-for-senior-citizens /guides/scooter-for-seniors-homemakers/ 301
+/blog/electric-scooter-for-senior-citizens/ /guides/scooter-for-seniors-homemakers/ 301
+/hi/blog/electric-scooter-for-senior-citizens /hi/guides/scooter-for-seniors-homemakers/ 301
+/hi/blog/electric-scooter-for-senior-citizens/ /hi/guides/scooter-for-seniors-homemakers/ 301

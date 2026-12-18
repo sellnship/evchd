@@ -1,0 +1,36 @@
+---
+/**
+ * AuthorsIndex — /authors/ and /hi/authors/. Lists everyone who writes or
+ * reviews for the site, so the breadcrumb "Authors" step resolves (it 404'd).
+ */
+import '../styles/inner.css';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Eyebrow from './Eyebrow.astro';
+import { authors } from '../data/types';
+import { localizePath, type Lang } from '../i18n';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const L = lang === 'hi'
+  ? { title: 'लेखक और समीक्षक — EV Chandigarh', eyebrow: 'लेखक', h1: 'इस साइट पर कौन लिखता है', desc: 'EV Chandigarh के हर लेख पर लेखक और समीक्षक का नाम होता है। यहाँ उनका परिचय और उनके लेख हैं।', more: 'परिचय और लेख देखें' }
+  : { title: 'Authors and reviewers — EV Chandigarh', eyebrow: 'Authors', h1: 'Who writes for EV Chandigarh', desc: 'Every article on EV Chandigarh names its author and reviewer. Here is who they are and what they have written.', more: 'Read bio and articles' };
+---
+<BaseLayout title={L.title} description={L.desc} type="website">
+  <section class="listing wrap">
+    <header class="listing-head">
+      <Eyebrow text={L.eyebrow} />
+      <h1 class="listing-title disp">{L.h1}</h1>
+      <p class="listing-desc">{L.desc}</p>
+    </header>
+    <div class="prose">
+      {authors.authors.map((a) => (
+        <section>
+          <h2><a href={localizePath(`/authors/${a.id}`, lang)}>{a.name}</a></h2>
+          <p><strong>{(lang === 'hi' && a.role_hi) || a.role}</strong></p>
+          <p>{(lang === 'hi' && a.bio_hi) || a.bio}</p>
+          <p><a href={localizePath(`/authors/${a.id}`, lang)}>{L.more} →</a></p>
+        </section>
+      ))}
+    </div>
+  </section>
+</BaseLayout>
