@@ -4,6 +4,7 @@ import sitemap from '@astrojs/sitemap';
 import { readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { isNoindexPath } from './src/data/seo-policy.mjs';
 
 // Keep empty hubs out of the sitemap (their pages are also noindex). The
 // glossary has no entries yet; it re-enters the sitemap once a .md exists.
@@ -44,7 +45,11 @@ export default defineConfig({
   integrations: [
     trailingSlashLinks(),
     sitemap({
-      filter: (page) => !(glossaryEmpty && /\/(hi\/)?glossary\//.test(new URL(page).pathname)),
+      filter: (page) => {
+        const path = new URL(page).pathname;
+        if (glossaryEmpty && /\/(hi\/)?glossary\//.test(path)) return false;
+        return !isNoindexPath(path);
+      },
     }),
   ],
 });

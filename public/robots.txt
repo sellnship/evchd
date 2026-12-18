@@ -1,6 +1,8 @@
 # www.evchandigarh.in — allow all crawlers (including Google's AdSense crawler)
 User-agent: *
 Allow: /
+Disallow: /admin/
+Disallow: /_admin-astro/
 
 User-agent: Mediapartners-Google
 Allow: /

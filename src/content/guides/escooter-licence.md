@@ -1,61 +1,76 @@
 ---
 title: "Do you actually need a licence for an electric scooter in Chandigarh?"
-description: "The ≤25 km/h, ≤250W exemption lets you skip the RTO entirely — but there's a motor-power catch that quietly cancels it. Here's the rule, exactly."
+description: "A scooter is licence-free only if it meets every Rule 2(u) condition, not just the 25 km/h one. Here is the rule, the proposed 600W change and a five-point check for the showroom."
 category: "Rules"
 heroImage: "/images/escooter-licence-hero.webp"
 author: "rajinder-singh"
 reviewedBy: "rajinder-singh"
 datePublished: 2026-06-10
-dateModified: 2026-06-12
-tags: ["licence", "RTO", "registration", "low-speed", "Chandigarh"]
+dateModified: 2026-12-19
+tags: ["licence", "RTO", "registration", "low-speed", "Chandigarh", "CMVR"]
 draft: false
 ---
 
-A low-speed electric scooter is the rare vehicle you can buy in the morning and ride home the same afternoon — no licence, no registration, no number plate. But that exemption rests on **two** numbers, and getting one of them wrong quietly turns a "no-paperwork" scooter into a vehicle the RTO expects to see.
+**Short answer:** you need no driving licence, no RTO registration and no number plate only if your scooter qualifies as an exempt battery-operated vehicle under **Rule 2(u) of the Central Motor Vehicles Rules, 1989**. If it does not qualify, it is an ordinary motor vehicle and the full RTO process applies. The same rule applies in Chandigarh, Mohali and Panchkula.
 
-## The rule, exactly
+## The rule: four conditions, all at once
 
-Under the Central Motor Vehicles Rules (CMVR), an electric two-wheeler is exempt from registration and licensing only when it meets **both** of these conditions:
+Rule 2(u) says a battery-operated two-wheeler is **not deemed a motor vehicle** when all of these are true **and have been verified by a testing agency named in Rule 126** (such as ARAI or ICAT):
 
-- a top speed of **25 km/h or less**, and
-- a continuous-rated motor of **250 watts or less**.
+| Condition | Limit in force today |
+|---|---|
+| Motor power (30-minute rating) | **less than 250 W** (0.25 kW) |
+| Top speed | **less than 25 km/h** |
+| Unladen weight (without battery) | **not more than 60 kg** |
+| Safety fittings | suitable brakes and front and rear reflectors |
 
-Meet both and the scooter is not classified as a "motor vehicle" for registration. In practice that means **no driving licence, no RTO registration, no road tax, no number plate**, and no legally mandated insurance. The minimum age to ride is **16**.
+Two points are easy to miss.
 
-Because there's no registration step, an exempt scooter is ready to ride the moment you buy it — your total on-road cost is simply the ex-showroom price.
+- **Peak power doesn't count.** The power figure is the motor's 30-minute rating, not its peak.
+- **The rule needs proof, not a sticker.** "Verified by a testing agency" means there should be a certificate for the model, not just a brochure that says 25 km/h.
 
----
+## The proposed 600 W change is not law yet
 
-## The catch most sellers won't mention
+On 21 August 2026 the Ministry of Road Transport and Highways (MoRTH) published a **draft** amendment to Rule 2(u). It proposes:
 
-Speed alone is **not** enough. A scooter electronically capped at 25 km/h but fitted with a motor rated *above* 250W is still, in law, a registrable motor vehicle — licence, registration, road tax and all. The exemption checks **power and speed together**.
+- raising the power limit to **below 600 W**
+- keeping the **25 km/h** speed cap
+- removing the **60 kg** weight limit
 
-This is the single most common point that gets glossed over on a showroom floor. Before you treat any scooter as "no-licence", confirm the **continuous** motor rating in writing — not the peak figure — and that it is 250W or under. Among the low-speed models sold across the Tricity (the Zelio Gracy and Logix lines, for instance), the mainstream variants are built to the ≤25 km/h, ≤250W spec — but the only number that protects you is the one on *your* scooter's spec sheet.
+The draft named 1 October 2026 as its start date. However, we could not find a **final notification** in the Gazette of India when we checked on 19 December 2026. Until a final notification is published, the 250 W and 60 kg limits above are the ones that apply.
 
----
+If a seller tells you a 400–600 W scooter is "now licence-free", ask them for the final gazette notification number. We will update this page the day a final notification appears.
 
-## What you save by staying exempt
+## Check these five things in the showroom
 
-Skipping registration saves a modest **one-time** amount — the green number plate (around ₹400–500, fitted only on registered EVs) and the registration processing — plus the time and paperwork. The bigger saving is recurring: you avoid **mandatory insurance, which runs roughly ₹1,500–3,000 a year**. Note that road tax is ₹0 on an electric two-wheeler in the Tricity even when registered (Chandigarh and Punjab both give a 100% EV road-tax exemption in 2026), so "no road tax" is not a low-speed-only saving — don't overstate the registration side.
+1. **The certificate.** Ask for the testing-agency certificate (ARAI, ICAT or another Rule 126 agency) for the exact model and variant. Keep a copy with your invoice.
+2. **Motor power, 30-minute rating, in writing.** Ask for it on the spec sheet or invoice. A "250 W" figure that is really a peak rating doesn't count.
+3. **Unladen weight without the battery.** It must be 60 kg or less.
+4. **A flat-road speed check.** The scooter should not reach 25 km/h. If it does, the controller may have been tuned.
+5. **The invoice wording.** The invoice should carry the chassis number and describe the model as the certified low-speed variant. You will need this document if you are ever asked to prove ownership. See our [guide to proving ownership without a number plate](/blog/electric-scooter-without-number-plate-ownership-proof/).
 
-A note on insurance: third-party cover is **not** legally mandated for a non-RTO low-speed scooter, and voluntary cover is available and worth considering. Interpretations vary, and on-ground enforcement differs, so treat insurance as a "confirm with your local RTO" question rather than a settled yes/no.
+## Modifications cancel the exemption
 
----
+Some sellers and mechanics offer to "unlock" a controller or fit a bigger motor. A switch that lets the scooter go past 25 km/h has the same effect. Once any of these changes is made, the scooter no longer meets Rule 2(u), and in law you are riding an unregistered motor vehicle without a licence or insurance. If you need more speed, buy a registered EV instead.
 
-## Tricity nuance: one rule, three administrations
+## What changes if your scooter is NOT exempt
 
-The CMVR is central law and applies **identically** across the region — but it's enforced by three different transport set-ups:
+A scooter that misses any of the conditions is a motor vehicle. It needs a driving licence, RTO registration, a number plate and at least third-party insurance before it goes on the road.
 
-- **Chandigarh** — Union Territory
-- **Mohali** — Punjab
-- **Panchkula** — Haryana
+Registration happens in your own jurisdiction:
 
-Day-to-day enforcement can differ slightly between the UT, Punjab and Haryana, so if you're buying near a border or plan to ride across one regularly, confirm the current position with your **local RTO** before you rely on it.
+- Chandigarh (UT): the Registering and Licensing Authority
+- Mohali: the Punjab transport department
+- Panchkula: the Haryana transport department
 
-## The bottom line
+Fees, road tax and subsidies differ between the three. They are covered in our page on [road tax for electric two-wheelers in the Tricity](/news/road-tax-exemption-electric-two-wheeler-tricity-2026/).
 
-If — and only if — your scooter is genuinely **≤25 km/h and ≤250W continuous**, you need no licence and no registration, and you can ride it home today. If either number is over the line, it's a registrable vehicle and the full RTO process applies. Check both before you buy.
+## Who the low-speed class suits
+
+The 25 km/h cap suits short city trips: sector-to-sector commutes, school and college runs, market errands, and riders who don't hold a licence. It suits long stretches on fast roads less well. If your daily route includes those, compare running costs on our [petrol vs EV cost guide](/guides/petrol-vs-ev-scooter-cost/) before deciding. Exempt or not, wear a helmet and ride defensively.
 
 ## Sources
 
-- Central Motor Vehicles Rules (CMVR); cross-verified across multiple 2026 sources, June 2026.
+- Central Motor Vehicles Rules, 1989, Rule 2(u) (definition of Battery Operated Vehicle and the exemption proviso). [CMVR text, hosted by the Comptroller and Auditor General of India](https://cag.gov.in/uploads/media/Cmvr1989-20200726065919.pdf). Checked 19 December 2026.
+- MoRTH draft notification amending Rule 2(u), 21 August 2026 (proposed 600 W limit and removal of the 60 kg cap). Status: draft; no final notification found when checked on 19 December 2026. Confirm on [egazette.gov.in](https://egazette.gov.in/) or [morth.gov.in](https://morth.gov.in/).
+- AIS-049, CMVR Type Approval for Battery Operated Vehicles (ARAI). [Text](https://law.resource.org/pub/in/bis/ais/arai.in.ais.049.2011.pdf). Checked 19 December 2026.

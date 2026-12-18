@@ -13,6 +13,7 @@ import CookieNotice from '../components/CookieNotice.astro';
 import { getLangFromUrl, useTranslations, localizePath, toEnPath } from '../i18n';
 import { resolveCounterpart } from '../lib/counterpart';
 import { authors } from '../data/types';
+import { isNoindexPath } from '../data/seo-policy.mjs';
 
 interface Props {
   title: string;
@@ -178,7 +179,7 @@ const breadcrumb = segs.length
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
 
     <!-- Discover-critical: enables the large-image card in Discover (+CTR) -->
-    <meta name="robots" content={noindex ? 'noindex, follow' : 'max-image-preview:large, index, follow'} />
+    <meta name="robots" content={noindex || isNoindexPath(Astro.url.pathname) ? 'noindex, follow' : 'max-image-preview:large, index, follow'} />
 
     <!-- Fonts: Google Fonts, display=swap (non-render-blocking) -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />

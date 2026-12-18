@@ -212,6 +212,8 @@ footer { padding: 64px 0 40px; background: var(--night); color: var(--concrete);
    allowed) hides reveals so the GSAP intro doesn't flash. JS animates them in;
    if JS/GSAP never runs, a head failsafe removes .pre-anim. */
 .pre-anim .reveal { opacity: 0; transform: translateY(24px); }
+/* Hero copy is the LCP element: never hide it while JS loads. */
+.pre-anim .hero .reveal { opacity: 1; transform: none; }
 
 /* mobile nav (≤900px): hamburger + drawer. Desktop nav is unchanged. */
 .nav-toggle { display: none; }

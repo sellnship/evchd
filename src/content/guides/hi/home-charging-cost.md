@@ -7,7 +7,7 @@ heroImage: "/images/home-charging-cost-hero.webp"
 author: "rajinder-singh"
 reviewedBy: "rajinder-singh"
 datePublished: 2026-06-15
-dateModified: 2026-06-15
+dateModified: 2026-12-19
 tags: ["charging", "running cost", "electricity tariff", "Chandigarh", "Mohali"]
 draft: false
 ---
@@ -54,6 +54,22 @@ Border के पार, **Mohali** (PSPCL, Punjab) पहले 300 units क�
 - **Petrol:** \~₹60–90/दिन → **₹1,800–2,700 महीना**
 
 Conservative end पर भी, यह हर महीने हज़ार रुपये से ज़्यादा वापस आपकी जेब में — और यह तो oil change, servicing और बढ़ती petrol की क़ीमत गिनने से पहले है।
+
+## Charging से आपके monthly bill में कितना जुड़ता है
+
+इसे समझने का सबसे आसान तरीक़ा है — हर महीने कितने units जुड़ते हैं। एक low-speed scooter लगभग **60 km के लिए करीब 2 units** लेता है, यानी हर 30 km पर करीब एक unit। 30 दिन के महीने में इसका हिसाब कुछ ऐसा बनता है:
+
+| रोज़ की दूरी | महीने में जुड़ने वाले units | ~₹5/unit पर खर्च |
+|---|---|---|
+| 20 km | ~20 units | ~₹100 |
+| 30 km | ~30 units | ~₹150 |
+| 50 km | ~50 units | ~₹250 |
+
+ये units आपके घर की पहले से हो रही खपत के ऊपर जुड़ते हैं। Tariff tiered है, इसलिए असल फ़र्क़ आपके bill के **सबसे ऊपर** वाले units से पड़ता है। अगर आपका घर आम तौर पर किसी slab की सीमा के ठीक नीचे रहता है, जैसे करीब 150 units, तो scooter के 20–50 units सबसे सस्ते slab के बजाय अगले slab (करीब ₹4.80/unit) में जा सकते हैं। इसीलिए हम planning के लिए ~₹5/unit इस्तेमाल करते हैं — extra units किसी भी slab में जाएँ, यह अंदाज़ा ईमानदार रहता है।
+
+## अपना slab कैसे जाँचें
+
+पिछले कुछ महीनों का बिजली का bill देखें और कुल units नोट करें। उन्हें ऊपर दिए slab से मिलाएँ। अगर scooter के monthly units जोड़ने के बाद भी आप आराम से सबसे निचले slab में हैं, तो आपका असल खर्च हमारे अंदाज़े से कम होगा। अगर आप पहले से ज़्यादा बिजली इस्तेमाल करते हैं, तो extra units के लिए करीब ₹5.40/unit मानकर चलें।
 
 ## निचोड़
 

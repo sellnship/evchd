@@ -15,6 +15,7 @@
  *     next unrelated deploy.
  */
 import { neon } from '@neondatabase/serverless';
+import { RETIRED_BLOG } from '../data/seo-policy.mjs';
 
 export function blogLoader() {
   return {
@@ -36,7 +37,9 @@ export function blogLoader() {
         ORDER BY date_published DESC`;
 
       store.clear();
+      let skipped = 0;
       for (const r of rows) {
+        if (RETIRED_BLOG.has(r.slug)) { skipped++; continue; } // retired: 301'd in _redirects
         const id = r.lang === 'hi' ? `hi/${r.slug}` : r.slug;
         const data = await parseData({
           id,
@@ -64,7 +67,7 @@ export function blogLoader() {
           digest: generateDigest({ ...data, body: r.body_md }),
         });
       }
-      logger.info(`Loaded ${rows.length} published blog article(s) from Neon.`);
+      logger.info(`Loaded ${rows.length - skipped} published blog article(s) from Neon (${skipped} retired, skipped).`);
     },
   };
 }
