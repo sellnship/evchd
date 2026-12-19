@@ -1,6 +1,6 @@
 ---
 title: "Tricity में घर पर electric scooter charge करना: असल में कितना खर्चा"
-description: "एक full overnight charge करीब ₹10 — यानी ~₹5/unit के all-in rate पर लगभग दो units। यहाँ है हिसाब, tiered tariff, और Tricity की तुलना।"
+description: "Low-speed scooter का एक full charge करीब 2 units लेता है। Chandigarh के 2026-27 tariff पर यह आपके slab के हिसाब से ₹6–11 बनता है। यहाँ है slab table, हिसाब का तरीका और महीने का उदाहरण।"
 category: "Charging"
 lang: "hi"
 heroImage: "/images/home-charging-cost-hero.webp"
@@ -12,71 +12,70 @@ tags: ["charging", "running cost", "electricity tariff", "Chandigarh", "Mohali"]
 draft: false
 ---
 
-आपको न कोई special charger चाहिए, न special connection। Low-speed electric scooter एक आम 5A wall socket से charge होता है — वही जो आपका phone इस्तेमाल करता है — और खर्चा इतना कम है कि ज़्यादातर owners इसके बारे में सोचना ही छोड़ देते हैं। यहाँ साफ़ बताते हैं कि "कम" का मतलब क्या है।
+**सीधा जवाब:** low-speed electric scooter का एक full charge करीब **2 units (kWh)** लेता है। Chandigarh के 2026-27 के domestic tariff पर इसका खर्च **₹6 से ₹11** बनता है, यह इस पर निर्भर है कि आपके घर की extra units किस slab में जाती हैं। ज़्यादातर घर **करीब ₹10 प्रति charge** मानकर चलें, यानी लगभग **₹0.17 प्रति km**। नया connection नहीं चाहिए: scooter का अपना charger एक आम earthed socket में लगता है।
 
-## एक full charge: करीब दो units
+## Chandigarh का 2026-27 का domestic tariff
 
-एक सामान्य low-speed scooter empty से full charge पर करीब **दो units (kWh)** लेता है। इन units की cost आपके domestic tariff slab पर निर्भर करती है।
+Joint Electricity Regulatory Commission (JERC) ने 30 अक्टूबर 2025 के order में Chandigarh Power Distribution Ltd (CPDL) का tariff पाँच साल के लिए तय किया है। FY 2026-27 के domestic (LTDS-II) rates ये हैं:
 
-**Chandigarh** में, JERC domestic tariff (1 November 2025 से लागू) **tiered** है:
-
-- सबसे कम slab पर करीब **₹2.75 प्रति unit**
-- 151–400 units के लिए करीब **₹4.80 प्रति unit**
-- 400 units से ऊपर करीब **₹5.40 प्रति unit**
-
-प्रति-unit energy charge के ऊपर एक छोटा fixed charge (करीब ₹20–30 प्रति kW प्रति महीना) और electricity duty भी लगता है। इसलिए सबसे सस्ता slab बताने के बजाय running-cost का हिसाब **करीब ₹5 प्रति unit के all-in rate** पर लगाना ईमानदारी है — एक fair, थोड़ा conservative average। कम use वाले घर जो lowest slab पर हैं, सच में कम देते हैं।
-
-उस all-in rate पर, एक **\~2-unit charge की cost करीब ₹10** पड़ती है (lowest slab पर हों तो और कम)।
-
----
-
-## प्रति किलोमीटर, और petrol के मुक़ाबले
-
-यह low-speed EV चलाने के लिए करीब **₹0.17 प्रति km** बनता है — एक \~₹10 का charge करीब 60 km की range पर फैला हुआ। उतनी ही दूरी petrol scooter पर करीब **₹2.5–3.3 प्रति km** पड़ती है।
-
-सीधे शब्दों में: करीब **₹10** का एक full overnight charge आपको उतना ही दूर ले जाता है जितना **₹150–200** का petrol। यही फ़र्क़ EV के पूरे running-cost case की जड़ है, और यह हर एक दिन जुड़ता जाता है।
-
----
-
-## Tricity की तुलना
-
-यह वो बारीकी है जो आपको किसी national spec sheet पर नहीं मिलेगी। Chandigarh का domestic tariff tiered है, इसलिए lowest slab (\~₹2.75/unit) वाला कम-use household उस heavy user से काफ़ी कम देता है जो ₹5.40/unit की तरफ़ चढ़ता है।
-
-Border के पार, **Mohali** (PSPCL, Punjab) पहले 300 units के लिए करीब **₹5.40/unit** पर है, और **Panchkula** (Haryana) भी काफ़ी हद तक इसी के आसपास है। यानी तीनों शहर एक typical bill पर ज़्यादा दूर नहीं हैं — असली, ownable बात यह है कि Chandigarh के नीचे वाले slabs हल्के domestic use को reward करते हैं, न कि यह कि वह पड़ोसियों से बहुत सस्ता है। किसी भी हाल में, करीब ₹5 प्रति unit all-in पर running cost petrol का एक छोटा हिस्सा ही रहती है।
-
----
-
-## एक worked example
-
-रोज़ 30 km चलाएँ, हर दिन:
-
-- **EV:** \~₹5/दिन (30 km × ₹0.17) → करीब **₹150 महीना**
-- **Petrol:** \~₹60–90/दिन → **₹1,800–2,700 महीना**
-
-Conservative end पर भी, यह हर महीने हज़ार रुपये से ज़्यादा वापस आपकी जेब में — और यह तो oil change, servicing और बढ़ती petrol की क़ीमत गिनने से पहले है।
-
-## Charging से आपके monthly bill में कितना जुड़ता है
-
-इसे समझने का सबसे आसान तरीक़ा है — हर महीने कितने units जुड़ते हैं। एक low-speed scooter लगभग **60 km के लिए करीब 2 units** लेता है, यानी हर 30 km पर करीब एक unit। 30 दिन के महीने में इसका हिसाब कुछ ऐसा बनता है:
-
-| रोज़ की दूरी | महीने में जुड़ने वाले units | ~₹5/unit पर खर्च |
+| महीने की units | प्रति unit energy charge | 2 units का एक charge |
 |---|---|---|
-| 20 km | ~20 units | ~₹100 |
-| 30 km | ~30 units | ~₹150 |
-| 50 km | ~50 units | ~₹250 |
+| 0–100 | ₹2.95 | ₹5.90 |
+| 101–200 | ₹3.75 | ₹7.50 |
+| 201–300 | ₹4.80 | ₹9.60 |
+| 301–400 | ₹5.00 | ₹10.00 |
+| 400 से ऊपर | ₹5.40 | ₹10.80 |
 
-ये units आपके घर की पहले से हो रही खपत के ऊपर जुड़ते हैं। Tariff tiered है, इसलिए असल फ़र्क़ आपके bill के **सबसे ऊपर** वाले units से पड़ता है। अगर आपका घर आम तौर पर किसी slab की सीमा के ठीक नीचे रहता है, जैसे करीब 150 units, तो scooter के 20–50 units सबसे सस्ते slab के बजाय अगले slab (करीब ₹4.80/unit) में जा सकते हैं। इसीलिए हम planning के लिए ~₹5/unit इस्तेमाल करते हैं — extra units किसी भी slab में जाएँ, यह अंदाज़ा ईमानदार रहता है।
+Energy charge के ऊपर **sanctioned load पर ₹30 प्रति kW प्रति माह fixed charge** लगता है। Scooter से आपका sanctioned load नहीं बदलता, इसलिए यह charge वही रहता है। Bill में fuel-cost adjustment और electricity duty भी जुड़ते हैं, और ये दोनों हर महीने बदल सकते हैं।
 
-## अपना slab कैसे जाँचें
+## आपके scooter पर कौन-सा slab लगेगा
 
-पिछले कुछ महीनों का बिजली का bill देखें और कुल units नोट करें। उन्हें ऊपर दिए slab से मिलाएँ। अगर scooter के monthly units जोड़ने के बाद भी आप आराम से सबसे निचले slab में हैं, तो आपका असल खर्च हमारे अंदाज़े से कम होगा। अगर आप पहले से ज़्यादा बिजली इस्तेमाल करते हैं, तो extra units के लिए करीब ₹5.40/unit मानकर चलें।
+Scooter की units आपके घर की पहले से हो रही खपत के ऊपर जुड़ती हैं, इसलिए उन पर वही दर लगती है जो आपके bill का **सबसे ऊँचा** slab है।
 
-## निचोड़
+- **आपका घर महीने में करीब 150 units इस्तेमाल करता है।** Scooter की extra 25 units 101–200 slab में ₹3.75 प्रति unit पर जुड़ेंगी।
+- **आपका घर करीब 350 units इस्तेमाल करता है,** जो गर्मियों में AC के साथ आम है। Extra units ₹5.00 प्रति unit पड़ेंगी, और कुछ ₹5.40 वाले slab में भी जा सकती हैं।
 
-Low-speed EV को घर पर charge करना सस्ता, आसान और बिना किसी infrastructure के है: एक normal socket, रात में करीब दो units, all-in ₹5/unit पर एक full charge करीब ₹10। Chandigarh, Mohali और Panchkula — तीनों में running cost इतनी कम है कि petrol की तुलना नज़दीक रहती ही नहीं।
+अपना slab जानने के लिए पिछले कुछ bills पर "units consumed" देखें। नीचे की table से scooter की महीने की units जोड़ें और देखें कि total किस slab में आता है। इसीलिए हम planning के लिए **₹5.00 प्रति unit** लेते हैं: ज़्यादातर घरों के लिए यह सही बैठता है, और कम खपत वालों के लिए थोड़ा ज़्यादा ही आँकता है।
+
+## Charging से महीने के bill में कितना जुड़ता है
+
+Low-speed scooter करीब 60 km के लिए लगभग 2 units लेता है, यानी हर 30 km पर करीब एक unit। 30 दिन के महीने में:
+
+| रोज़ की दूरी | महीने में extra units | ₹5.00 प्रति unit पर extra खर्च | उतनी ही दूरी petrol पर |
+|---|---|---|---|
+| 20 km | ~20 units | ~₹100 | ~₹1,350 |
+| 30 km | ~30 units | ~₹150 | ~₹2,030 |
+| 50 km | ~50 units | ~₹250 | ~₹3,385 |
+
+Petrol वाला column ₹101.54 प्रति लीटर (दिसंबर 2026 की शुरुआत में Chandigarh का भाव) और 110 cc scooter की 45 km प्रति लीटर mileage मानकर है। आपका scooter प्रति लीटर कम km देता है, तो petrol का खर्च और ज़्यादा होगा।
+
+## उदाहरण
+
+Riya रोज़ college आने-जाने में 25 km चलाती है, यानी महीने में 750 km।
+
+1. **बिजली:** 750 km ÷ 30 km प्रति unit = **25 units**।
+2. **उसका slab:** उसके परिवार का bill आम तौर पर करीब 260 units आता है, इसलिए scooter की 25 units 201–300 slab में ₹4.80 पर जुड़ती हैं।
+3. **खर्च:** 25 × ₹4.80 = **₹120 महीना**।
+4. **Petrol:** वही 750 km, 45 km प्रति लीटर पर करीब 16.7 लीटर। ₹101.54 प्रति लीटर पर **करीब ₹1,690 महीना**।
+
+ये सारे नंबर आप हमारे [running-cost calculator](/hi/calculators/) में बदल सकते हैं।
+
+## Mohali और Panchkula
+
+Mohali में PSPCL, Punjab के tariff पर बिल करता है, और Punjab के domestic connections को राज्य योजना के तहत हर महीने कुछ units मुफ़्त भी मिलती हैं। Panchkula में UHBVN, Haryana के tariff पर बिल करता है, और वहाँ domestic दर आपके sanctioned load पर निर्भर करती है। हमने इन दोनों schedules को अभी official orders से नहीं मिलाया है, इसलिए यहाँ उनकी दरें नहीं दे रहे। Calculator में अपने bill पर लिखी प्रति unit दर डालें। हिसाब का तरीका हर जगह यही है।
+
+## Plug लगाने से पहले: checklist
+
+- [ ] ठीक से earthed **wall socket** इस्तेमाल करें जो charger के plug से मेल खाए; multi-plug extension board नहीं।
+- [ ] सूखी, हवादार जगह पर charge करें, किसी भी जलने वाली चीज़ से दूर।
+- [ ] Scooter के साथ आया charger ही इस्तेमाल करें। सस्ता replacement battery से मेल न खाए, ऐसा हो सकता है।
+- [ ] Charge पूरा होते ही plug निकाल दें।
+- [ ] Housing society में हैं तो लिखित में तय करें कि कहाँ charge करेंगे और units कैसे गिनी जाएँगी।
+
+बिना garage के charging के लिए देखें: [flat में रहते हुए charging](/hi/guides/charging-without-a-garage/)। Petrol से पूरी तुलना के लिए: [petrol बनाम EV scooter खर्च](/hi/guides/petrol-vs-ev-scooter-cost/)।
 
 ## स्रोत
 
-- Joint Electricity Regulatory Commission (JERC) / Chandigarh Power Distribution Ltd domestic tariff order, 1 November 2025 से लागू (tiered: \~₹2.75/unit lowest slab, \~₹4.80 for 151–400 units, \~₹5.40 above 400); *The Tribune*, Oct/Nov 2025 में रिपोर्ट।
-- Mohali / Punjab domestic tariff (PSPCL), पहले 300 units के लिए \~₹5.40/unit; Panchkula / Haryana comparable।
-- EV India running-cost figures और manufacturer guidance; June 2026।
+- Joint Electricity Regulatory Commission (JERC), Chandigarh Power Distribution Ltd का tariff order, Petition No. 150/2025, 30 अक्टूबर 2025, Table 121 (FY 2025-26 से FY 2029-30 के approved tariff)। [Approved tariff schedule (PDF)](https://www.chandigarhpower.com/CPDLDOC/Approved_Tariff_Schedule.pdf)। 19 दिसंबर 2026 को जाँचा।
+- Chandigarh में petrol का भाव: ₹101.54 प्रति लीटर, दिसंबर 2026 की शुरुआत में बताया गया। उस दिन का भाव अपने pump पर देखें।
+- प्रति charge बिजली (~60 km के लिए ~2 units) और petrol mileage (45 km प्रति लीटर) काम चलाने वाली मान्यताएँ हैं, ताकि आप इन्हें अपने नंबरों से बदल सकें।

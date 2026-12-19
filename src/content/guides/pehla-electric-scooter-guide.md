@@ -7,7 +7,7 @@ heroImage: "/images/pehla-electric-scooter-guide-hero.webp"
 author: "rajinder-singh"
 reviewedBy: "rajinder-singh"
 datePublished: 2026-06-15
-dateModified: 2026-06-15
+dateModified: 2026-12-19
 tags: ["Buying Guide", "low-speed", "Tricity"]
 draft: false
 ---
@@ -50,7 +50,7 @@ Low-speed scooters do **not** get a government subsidy like PM E-DRIVE — that 
 
 This is usually a Tricity buyer's very first question.
 
-**Per the JERC tariff order** (effective 1 November 2025), Chandigarh's domestic electricity rate is tiered — around ₹2.75/unit at the lowest slab, around ₹4.80/unit in the middle slab, and up to ₹5.40/unit higher up. In Mohali, PSPCL's rate is around ₹5.40/unit for the first 300 units, and Panchkula (Haryana, UHBVN) sits in the same range.
+**Per the JERC tariff order** of 30 October 2025, chandigarh's domestic tariff for 2026-27 (JERC order of 30 October 2025) runs from ₹2.95 a unit for the first 100 units to ₹5.40 above 400 units, with ₹5.00 for 301–400 units. Mohali (PSPCL) and Panchkula (UHBVN) bill on their own state tariffs, so check the rate on your own bill there.
 
 **The running-cost maths:**
 
@@ -59,7 +59,7 @@ A low-speed electric scooter takes about **2 units** of electricity for a full c
 > **One full charge ≈ ₹10**
 > **At a 60 km range ≈ ₹0.17 per kilometre**
 
-The same distance on a petrol scooter burns **₹150–200 of petrol.**
+The same distance on a petrol scooter burns **about ₹135–175 of petrol** (₹101.54 a litre, 35–45 km a litre).
 
 If you ride 30 km a day, that's roughly ₹150–180 a month in electricity — where petrol was probably costing you ₹1,500–2,000.
 

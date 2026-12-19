@@ -7,7 +7,7 @@ heroImage: "/images/sub-40k-scooter-worth-it-hero.webp"
 author: "rajinder-singh"
 reviewedBy: "rajinder-singh"
 datePublished: 2026-06-14
-dateModified: 2026-06-14
+dateModified: 2026-12-19
 tags: ["Buying Guide", "low-speed", "Tricity"]
 draft: false
 ---
@@ -68,7 +68,7 @@ Service network matters more for low-speed scooters than many buyers realise, be
 
 ## The running cost: where the genuine saving is
 
-Regardless of the upfront price, the running cost of a low-speed electric scooter is genuinely low. Based on the JERC tariff order (effective 1 November 2025), Chandigarh's domestic electricity rate runs from roughly Rs 2.75 per unit at the lowest slab to around Rs 5.40 per unit at higher consumption. Mohali (PSPCL, Punjab) and Panchkula (Haryana, UHBVN) are broadly similar at around Rs 5.40 per unit for typical domestic consumption.
+Regardless of the upfront price, the running cost of a low-speed electric scooter is genuinely low. Chandigarh's domestic tariff for 2026-27 (JERC order of 30 October 2025) runs from ₹2.95 a unit for the first 100 units to ₹5.40 above 400 units, with ₹5.00 for 301–400 units. Mohali (PSPCL) and Panchkula (UHBVN) bill on their own state tariffs, so check the rate on your own bill there.
 
 Using roughly Rs 5 per unit as an honest all-in basis — accounting for fixed charges and electricity duty, not just the lowest slab — a full charge on a 60-km-range scooter uses approximately 2 units and costs roughly Rs 10. That works out to about Rs 0.17 per kilometre. Petrol for the same distance would cost Rs 150 to Rs 200.
 

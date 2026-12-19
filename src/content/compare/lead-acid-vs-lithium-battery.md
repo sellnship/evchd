@@ -7,7 +7,7 @@ heroImage: "/images/lead-acid-vs-lithium-battery-hero.webp"
 author: "rajinder-singh"
 reviewedBy: "rajinder-singh"
 datePublished: 2026-06-14
-dateModified: 2026-06-14
+dateModified: 2026-12-19
 tags: ["Comparison", "low-speed", "Tricity"]
 draft: false
 ---
@@ -22,7 +22,7 @@ When someone buying a low-speed scooter in Chandigarh, Mohali, or Panchkula asks
 
 Every low-speed scooter in this class — models like the Zelio Gracy, X-Men+, and Logix — runs on a 250 W BLDC hub motor and is capped at 25 km/h. That combination, as specified under the Central Motor Vehicles Rules, means no licence, no RTO registration, no road tax, and no mandatory insurance. That exemption applies equally whether the scooter carries a lead-acid pack or a lithium-ion pack. The battery chemistry you choose does not affect your legal standing on the road.
 
-The running cost per kilometre is also broadly the same for both types. At approximately Rs 5 per unit — which is a fair all-in basis for Tricity households once you account for the JERC tiered tariff in Chandigarh, PSPCL rates in Mohali (around Rs 5.40 per unit), and comparable Haryana rates in Panchkula — a full charge of roughly 2 units costs about Rs 10. Over a range of around 60 km, that works out to approximately Rs 0.17 per km, per the charging cost data verified against the JERC tariff order effective November 2025. Compare that with Rs 150–200 of petrol to cover the same distance on a conventional scooter.
+The running cost per kilometre is also broadly the same for both types. At Rs 5.00 per unit — Chandigarh's 2026-27 rate for 301–400 units under the JERC order of 30 October 2025 — a full charge of roughly 2 units costs about Rs 10. Over a range of around 60 km, that works out to approximately Rs 0.17 per km. Compare that with about Rs 135–175 of petrol (₹101.54 a litre at 35–45 km a litre) to cover the same distance on a conventional scooter.
 
 So both variants run cheap. The question is which one costs less over the life of ownership.
 

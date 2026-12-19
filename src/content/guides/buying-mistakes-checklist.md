@@ -7,7 +7,7 @@ heroImage: "/images/buying-mistakes-checklist-hero.webp"
 author: "rajinder-singh"
 reviewedBy: "rajinder-singh"
 datePublished: 2026-06-14
-dateModified: 2026-06-14
+dateModified: 2026-12-19
 tags: ["Buying Guide", "low-speed", "Tricity"]
 draft: false
 ---
@@ -49,7 +49,7 @@ As a working rule, verified in the model specifications: if your regular daily r
 
 On running cost, the battery type does not significantly change the per-km figure. At approximately Rs 5 per unit (the realistic all-in basis for Tricity households, accounting for fixed charges and electricity duty alongside the energy charge, per the JERC tariff order effective November 2025), a full charge consumes about 2 units and costs roughly Rs 10. Across a 60 km range, that works out to approximately Rs 0.17 per km — well below what a petrol vehicle costs for the same distance.
 
-A specific Chandigarh note: households on the lowest domestic slab under the JERC tariff pay around Rs 2.75 per unit and will see slightly lower running costs. Households in the 151 to 400-unit band pay around Rs 4.80 per unit, and above 400 units approximately Rs 5.40 per unit. Mohali (PSPCL, Punjab) and Panchkula (Haryana, UHBVN) sit at around Rs 5.40 per unit. The Rs 5 per unit basis is a fair and honest working average for most Tricity users.
+A specific Chandigarh note: Chandigarh's domestic tariff for 2026-27 (JERC order of 30 October 2025) runs from ₹2.95 a unit for the first 100 units to ₹5.40 above 400 units, with ₹5.00 for 301–400 units. Mohali (PSPCL) and Panchkula (UHBVN) bill on their own state tariffs, so check the rate on your own bill there.
 
 ---
 

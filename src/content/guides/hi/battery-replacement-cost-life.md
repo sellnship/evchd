@@ -7,7 +7,7 @@ heroImage: "/images/battery-replacement-cost-life-hi-hero.webp"
 author: "rajinder-singh"
 reviewedBy: "rajinder-singh"
 datePublished: 2026-06-14
-dateModified: 2026-06-14
+dateModified: 2026-12-19
 tags: ["Ownership", "low-speed", "Tricity"]
 draft: false
 ---
@@ -97,7 +97,7 @@ JERC के tariff order (Chandigarh) और PSPCL (Mohali) के मुता�
 
 Chandigarh, Mohali, और Panchkula में एक बात ध्यान देने वाली है:
 
-- **Chandigarh (UT):** JERC के tariff के मुताबिक सबसे कम slab लगभग ₹2.75/unit है — अगर आपके घर की कुल बिजली खपत कम है, तो charging और भी सस्ती पड़ती है।
+- **Chandigarh (UT):** JERC के 2026-27 tariff में पहले 100 units पर ₹2.95/unit है — अगर आपके घर की कुल बिजली खपत कम है, तो charging और भी सस्ती पड़ती है।
 - **Mohali (Punjab, PSPCL):** पहले 300 units के लिए लगभग ₹5.40/unit।
 - **Panchkula (Haryana, UHBVN):** इसी range में है।
 

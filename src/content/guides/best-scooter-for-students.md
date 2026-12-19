@@ -7,7 +7,7 @@ heroImage: "/images/best-scooter-for-students-hero.webp"
 author: "rajinder-singh"
 reviewedBy: "rajinder-singh"
 datePublished: 2026-06-14
-dateModified: 2026-06-14
+dateModified: 2026-12-19
 tags: ["Buying Guide", "low-speed", "Tricity"]
 draft: false
 ---
@@ -49,9 +49,9 @@ A full charge on a low-speed scooter draws roughly 2 units (kWh) of electricity.
 
 Over a rated range of around 60 km, that works out to roughly **Rs 0.17 per km**.
 
-For context: the same 60 km on a petrol two-wheeler would cost Rs 150–200 in fuel (per charging-cost data from manufacturer and EV India guidance, cross-checked against the JERC tariff).
+For context: the same 60 km on a petrol two-wheeler costs about Rs 135–175 in fuel (₹101.54 a litre in Chandigarh, early December 2026, at 35–45 km a litre).
 
-A note on the Chandigarh tariff specifically: per the JERC five-year tariff order (effective 1 November 2025, issued after the transition to Chandigarh Power Distribution Ltd), the domestic rate is tiered — roughly Rs 2.75 per unit at the lowest slab, around Rs 4.80 per unit for 151–400 units, and about Rs 5.40 per unit above 400 units. If your household stays in the lower consumption band, your actual per-charge cost will be somewhat less than Rs 10. Mohali (PSPCL, Punjab) sits at around Rs 5.40 per unit for the first 300 units; Panchkula (UHBVN, Haryana) is comparable. The Rs 5/unit basis used here is a reasonable middle estimate — not the cheapest possible, not the dearest.
+A note on the Chandigarh tariff: Chandigarh's domestic tariff for 2026-27 (JERC order of 30 October 2025) runs from ₹2.95 a unit for the first 100 units to ₹5.40 above 400 units, with ₹5.00 for 301–400 units. Mohali (PSPCL) and Panchkula (UHBVN) bill on their own state tariffs, so check the rate on your own bill there. If your household stays under 200 units a month, your per-charge cost will be below Rs 10.
 
 ---
 

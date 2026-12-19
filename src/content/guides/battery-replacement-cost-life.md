@@ -7,7 +7,7 @@ heroImage: "/images/battery-replacement-cost-life-hero.webp"
 author: "rajinder-singh"
 reviewedBy: "rajinder-singh"
 datePublished: 2026-06-14
-dateModified: 2026-06-14
+dateModified: 2026-12-19
 tags: ["Ownership", "low-speed", "Tricity"]
 draft: false
 ---
@@ -89,7 +89,7 @@ Chandigarh's sector grid and Mohali's IT corridor are well-surfaced and relative
 
 Tricity summers push ambient temperatures well above 40°C for weeks at a time. Heat is the most damaging environmental factor for both lead-acid and lithium batteries. Parking in direct sun and charging a hot battery immediately after a long ride in peak summer will accelerate degradation. Wherever possible, let the scooter cool in shade before charging during May and June.
 
-On electricity costs: Chandigarh's JERC domestic tariff (effective 1 November 2025, under the five-year tariff order following CPDL privatisation) is tiered — lower-usage households on the first slab pay around Rs 2.75 per unit, while heavier use climbs to around Rs 4.80 to Rs 5.40 per unit. Mohali (PSPCL) runs at around Rs 5.40 per unit for the first 300 units. Panchkula (Haryana, UHBVN) is comparable. For running-cost calculations, Rs 5 per unit is a fair and slightly conservative all-in basis that accounts for fixed charges and electricity duty — it applies honestly across all three Tricity areas.
+On electricity costs: Chandigarh's domestic tariff for 2026-27 (JERC order of 30 October 2025) runs from ₹2.95 a unit for the first 100 units to ₹5.40 above 400 units, with ₹5.00 for 301–400 units. Mohali (PSPCL) and Panchkula (UHBVN) bill on their own state tariffs, so check the rate on your own bill there. For running-cost maths we use ₹5.00 a unit, because a scooter's extra units land at the top of your bill.
 
 One more point worth noting: low-speed scooters meeting both the 25 km/h speed limit and the 250W motor rating under the Central Motor Vehicles Rules are exempt from RTO registration and mandatory insurance, and carry no green number plate. The recurring avoided cost is the mandatory insurance — roughly Rs 1,500 to Rs 3,000 a year — on top of a modest one-time registration/plate saving. (Road tax is Rs 0 on a Tricity electric two-wheeler even when registered.) That is worth remembering when you compare the total ownership cost to a petrol scooter or a registered high-speed EV.
 

@@ -10,8 +10,8 @@ const defaultRate = tariff.running_cost_basis_inr; // ~5
 const unitsPerCharge = parseFloat(String(charging.full_charge_units).replace(/[^\d.]/g, '')) || 2;
 const rangePerCharge = 60;
 const unitsPerKm = +(unitsPerCharge / rangePerCharge).toFixed(5);
-const PRESET_LOW = 2.75;
-const PRESET_HIGH = 5.4;
+const PRESET_LOW = 2.95;
+const PRESET_HIGH = 5.4; // CPDL FY 2026-27, above 400 units
 ---
 <BaseLayout
   title="कैलकुलेटर — EV Chandigarh"
@@ -37,8 +37,8 @@ const PRESET_HIGH = 5.4;
           <label for="rc-rate">बिजली रेट (₹/यूनिट)</label>
           <input id="rc-rate" type="number" inputmode="decimal" min="0" step="0.05" value={defaultRate} />
           <div class="calc-presets">
-            <button type="button" data-target="rc-rate" data-rate={PRESET_LOW}>Chandigarh कम ₹2.75</button>
-            <button type="button" data-target="rc-rate" data-rate={PRESET_HIGH}>Mohali ₹5.40</button>
+            <button type="button" data-target="rc-rate" data-rate={PRESET_LOW}>Chandigarh 0–100 unit ₹2.95</button>
+            <button type="button" data-target="rc-rate" data-rate={PRESET_HIGH}>Chandigarh 400+ unit ₹5.40</button>
           </div>
         </div>
         <div class="calc-out">
@@ -57,7 +57,7 @@ const PRESET_HIGH = 5.4;
         </div>
         <div class="calc-field">
           <label for="pe-petrol">पेट्रोल खर्चा (₹/km)</label>
-          <input id="pe-petrol" type="number" inputmode="decimal" min="0" step="0.1" value="2" />
+          <input id="pe-petrol" type="number" inputmode="decimal" min="0" step="0.05" value="2.25" />
         </div>
         <div class="calc-field">
           <label for="pe-rate">बिजली रेट (₹/यूनिट)</label>
@@ -86,8 +86,8 @@ const PRESET_HIGH = 5.4;
           <label for="cc-rate">बिजली रेट (₹/यूनिट)</label>
           <input id="cc-rate" type="number" inputmode="decimal" min="0" step="0.05" value={defaultRate} />
           <div class="calc-presets">
-            <button type="button" data-target="cc-rate" data-rate={PRESET_LOW}>Chandigarh कम ₹2.75</button>
-            <button type="button" data-target="cc-rate" data-rate={PRESET_HIGH}>Mohali ₹5.40</button>
+            <button type="button" data-target="cc-rate" data-rate={PRESET_LOW}>Chandigarh 0–100 unit ₹2.95</button>
+            <button type="button" data-target="cc-rate" data-rate={PRESET_HIGH}>Chandigarh 400+ unit ₹5.40</button>
           </div>
         </div>
         <div class="calc-field">
@@ -102,9 +102,30 @@ const PRESET_HIGH = 5.4;
       </form>
     </div>
 
-    <p class="calc-foot">
-      सिर्फ़ अनुमान। आधार: एक low-speed EV करीब {unitsPerCharge} यूनिट में फुल चार्ज, लगभग {rangePerCharge} km रेंज, ऑल-इन ~₹{defaultRate}/यूनिट पर (Chandigarh का टैरिफ़ स्लैब-वाइज़ है — सबसे नीचे ~₹2.75/यूनिट से ऊपर ~₹5.40 तक; Mohali और Panchkula करीब ₹5.40)। किसी नंबर पर भरोसा करने से पहले अपना स्लैब और स्कूटर की असली रेंज जाँच लें।
-    </p>
+    <section class="calc-method prose">
+      <h2>ये नंबर कैसे निकाले जाते हैं</h2>
+      <p>हर tool तीन चीज़ें गुणा करता है: आप कितना चलाते हैं, low-speed scooter प्रति km कितनी बिजली लेता है, और एक unit आपको कितने की पड़ती है। अपने scooter और bill के हिसाब से कोई भी नंबर बदलें।</p>
+      <h3>मान्यताएँ (19 दिसंबर 2026 को जाँची)</h3>
+      <table>
+        <thead><tr><th>Input</th><th>Default</th><th>कहाँ से</th></tr></thead>
+        <tbody>
+          <tr><td>एक full charge की बिजली</td><td>~{unitsPerCharge} unit (kWh)</td><td>आम low-speed battery pack और charger का नुक़सान। अपने scooter के लिए: battery volt × amp-hour ÷ 1,000, ऊपर से करीब 15% charging loss।</td></tr>
+          <tr><td>एक full charge की range</td><td>{rangePerCharge} km</td><td>Low-speed class का निचला सिरा; असली range अक्सर brochure से कम होती है (देखें <a href="/hi/guides/real-range-vs-brochure/">range guide</a>)।</td></tr>
+          <tr><td>बिजली की दर</td><td>₹{defaultRate} प्रति unit</td><td>Chandigarh (CPDL) domestic tariff, FY 2026-27, JERC order 30 अक्टूबर 2025: ₹2.95 (0–100 unit), ₹3.75 (101–200), ₹4.80 (201–300), ₹5.00 (301–400), ₹5.40 (400 से ऊपर), साथ में ₹30 प्रति kW प्रति माह fixed charge। Scooter की extra units bill के सबसे ऊपर वाले slab में जुड़ती हैं, इसलिए हम ₹5.00 (301–400 slab) लेते हैं।</td></tr>
+          <tr><td>Petrol का प्रति km खर्च</td><td>₹2.25</td><td>Chandigarh में petrol ₹101.54 प्रति लीटर (दिसंबर 2026 की शुरुआत) ÷ 45 km प्रति लीटर, 110 cc scooter की मानी गई mileage। अपनी mileage डालें।</td></tr>
+        </tbody>
+      </table>
+      <p>Mohali (PSPCL) और Panchkula (UHBVN) में बिल अपने-अपने राज्य के tariff पर बनता है, और Punjab के domestic connections को राज्य योजना के तहत हर महीने कुछ units मुफ़्त भी मिलती हैं। वहाँ रहते हैं तो अपने bill की दर डालें। Bill में fuel-cost adjustment और electricity duty भी जुड़ते हैं, जो हर महीने बदलते हैं।</p>
+      <h3>उदाहरण</h3>
+      <p>आप रोज़ 25 km चलाते हैं, 30 दिन: महीने में 750 km।</p>
+      <ul>
+        <li>बिजली: 750 km × (2 unit ÷ 60 km) = 25 unit। ₹5.00 प्रति unit पर <strong>₹125 महीना</strong>, करीब ₹0.17 प्रति km।</li>
+        <li>Petrol: 750 km × ₹2.25 = <strong>करीब ₹1,690 महीना</strong>।</li>
+        <li>फ़र्क: <strong>करीब ₹1,565 महीना</strong>, दोनों तरफ़ की servicing से पहले।</li>
+      </ul>
+      <p>सिर्फ़ अनुमान, quote नहीं। यह भी देखें: <a href="/hi/guides/home-charging-cost/">घर पर charging का असली खर्च</a> और <a href="/hi/guides/petrol-vs-ev-scooter-cost/">petrol बनाम EV खर्च</a>।</p>
+      <p class="calc-src">स्रोत: <a href="https://www.chandigarhpower.com/CPDLDOC/Approved_Tariff_Schedule.pdf" rel="noopener">CPDL के लिए JERC tariff order, Petition 150/2025, 30 अक्टूबर 2025 (approved tariff schedule)</a>; Chandigarh में 5 दिसंबर 2026 को बताया गया petrol का भाव।</p>
+    </section>
   </section>
 
   <style>
@@ -126,6 +147,10 @@ const PRESET_HIGH = 5.4;
     .calc-be { font-size: .9rem; color: var(--ink-soft); }
     .calc-be strong { font-family: "Space Grotesk", sans-serif; color: var(--charge-deep); }
     .calc-foot { margin-top: clamp(22px, 4vw, 34px); max-width: var(--read); font-size: .85rem; color: var(--ink-soft); line-height: 1.7; }
+    .calc-method { margin-top: clamp(32px, 5vw, 52px); max-width: var(--read); }
+    .calc-method table { width: 100%; border-collapse: collapse; font-size: .9rem; }
+    .calc-method th, .calc-method td { border: 1px solid var(--grid); padding: 8px 10px; text-align: left; vertical-align: top; }
+    .calc-src { font-size: .82rem; color: var(--ink-soft); }
     @media (max-width: 900px) { .calc-grid { grid-template-columns: 1fr; } }
   </style>
 </BaseLayout>

@@ -7,7 +7,7 @@ heroImage: "/images/charging-without-a-garage-hi-hero.webp"
 author: "rajinder-singh"
 reviewedBy: "rajinder-singh"
 datePublished: 2026-06-15
-dateModified: 2026-06-15
+dateModified: 2026-12-19
 tags: ["Charging", "low-speed", "Tricity"]
 draft: false
 ---
@@ -74,7 +74,7 @@ Chandigarh, Mohali और Panchkula की कई housing societies अब EV ch
 
 इस article का focus है **"कहाँ और कैसे"** — cost की detail अलग article में है। लेकिन एक rough idea के लिए:
 
-JERC के tariff order (effective 1 November 2025) के मुताबिक Chandigarh में domestic tariff सबसे कम slab पर करीब ₹2.75/unit है, और heavy use पर ₹5.40/unit तक जाता है। Mohali (PSPCL, Punjab) में पहले 300 units के लिए करीब ₹5.40/unit है।
+Chandigarh का 2026-27 का domestic tariff (JERC order, 30 अक्टूबर 2025) पहले 100 units पर ₹2.95 से शुरू होकर 400 units से ऊपर ₹5.40 तक जाता है; 301–400 units पर ₹5.00। Mohali (PSPCL) और Panchkula (UHBVN) में बिल अपने राज्य के tariff पर बनता है, इसलिए वहाँ अपने bill पर लिखी दर देखें। साथ में ₹30 प्रति kW प्रति माह fixed charge।
 
 एक fair average basis — करीब ₹5/unit all-in — पर, एक full charge का खर्च करीब **₹10** है।
 

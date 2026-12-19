@@ -7,7 +7,7 @@ heroImage: "/images/monsoon-safety-rain-hi-hero.webp"
 author: "rajinder-singh"
 reviewedBy: "rajinder-singh"
 datePublished: 2026-06-14
-dateModified: 2026-06-14
+dateModified: 2026-12-19
 tags: ["Ownership", "low-speed", "Tricity"]
 draft: false
 ---
@@ -79,7 +79,7 @@ Zelio के scooters में lead-acid/gel और lithium-ion दोनों
 
 Lead-acid battery को charge होने में 7-12 घंटे लगते हैं, lithium-ion को 4-5 घंटे। रात भर charge पर छोड़ना ज़्यादातर scooters के लिए ठीक है क्योंकि charger auto-cut होता है — लेकिन बारिश के दिनों में charger और socket की हालत एक बार ज़रूर देखें।
 
-JERC के tariff order के हिसाब से Chandigarh में एक full charge का खर्च लगभग ₹10 आता है (करीब 2 units)। Mohali में PSPCL rate पर यह थोड़ा ज़्यादा हो सकता है — लेकिन फिर भी petrol के मुकाबले बहुत कम।
+JERC के tariff order के हिसाब से Chandigarh में एक full charge का खर्च लगभग ₹10 आता है (करीब 2 units)। Mohali और Panchkula में दर अपने bill पर देखें — फिर भी petrol के मुक़ाबले यह बहुत कम रहता है।
 
 ---
 

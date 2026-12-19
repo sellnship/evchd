@@ -7,7 +7,7 @@ heroImage: "/images/lead-acid-vs-lithium-battery-hi-hero.webp"
 author: "rajinder-singh"
 reviewedBy: "rajinder-singh"
 datePublished: 2026-06-14
-dateModified: 2026-06-14
+dateModified: 2026-12-19
 tags: ["Comparison", "low-speed", "Tricity"]
 draft: false
 ---
@@ -66,7 +66,7 @@ JERC के tariff order के हिसाब से Chandigarh में घ�
 
 एक full charge में करीब 2 units लगती हैं — मतलब roughly **₹10 में full charge।** यह करीब 60 km की range देता है, जो per km लगभग **₹0.17** बैठता है।
 
-तुलना के लिए: उतनी ही दूरी petrol से चलने पर ₹150–200 लग सकते हैं।
+तुलना के लिए: उतनी ही दूरी petrol से चलने पर करीब ₹135–175 लग सकते हैं (₹101.54 प्रति लीटर, 35–45 km प्रति लीटर)।
 
 तो running cost के मामले में lead-acid और lithium के बीच फ़र्क नहीं है — दोनों ही सस्ते हैं petrol की तुलना में।
 
@@ -92,7 +92,7 @@ Chandigarh, Mohali, Panchkula — तीनों में CMVR के नि�
 
 बिजली की rates में भी थोड़ा फ़र्क है:
 
-- **Chandigarh:** सबसे कम slab ₹2.75/unit तक, लेकिन ज़्यादा use करने पर ₹5.40/unit तक पहुँच जाता है। JERC के पाँच साल के tariff order (FY 2025–26 से 2029–30) के मुताबिक।
+- **Chandigarh:** 2026-27 में ₹2.95/unit (पहले 100 units) से ₹5.40/unit (400 से ऊपर) तक; 301–400 units पर ₹5.00। JERC का tariff order, 30 अक्टूबर 2025।
 - **Mohali (Punjab/PSPCL):** पहले 300 units पर करीब ₹5.40/unit।
 - **Panchkula (Haryana/UHBVN):** इसी range में।
 

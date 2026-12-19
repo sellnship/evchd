@@ -7,7 +7,7 @@ heroImage: "/images/best-scooter-for-students-hi-hero.webp"
 author: "rajinder-singh"
 reviewedBy: "rajinder-singh"
 datePublished: 2026-06-14
-dateModified: 2026-06-14
+dateModified: 2026-12-19
 tags: ["Buying Guide", "low-speed", "Tricity"]
 draft: false
 ---
@@ -63,7 +63,7 @@ College की daily commute में आमतौर पर 10 से 30 km �
 
 एक full charge में करीब **2 units (kWh)** बिजली लगती है।
 
-Chandigarh में JERC का domestic tariff tiered है — सबसे कम slab पर करीब ₹2.75/unit, और ज़्यादा use पर ₹4.80–₹5.40/unit तक जाता है। Mohali में PSPCL का rate पहले 300 units के लिए करीब ₹5.40/unit है। Panchkula (Haryana, UHBVN) भी इसी range में है।
+Chandigarh का 2026-27 का domestic tariff (JERC order, 30 अक्टूबर 2025) पहले 100 units पर ₹2.95 से शुरू होकर 400 units से ऊपर ₹5.40 तक जाता है; 301–400 units पर ₹5.00। Mohali (PSPCL) और Panchkula (UHBVN) में बिल अपने राज्य के tariff पर बनता है, इसलिए वहाँ अपने bill पर लिखी दर देखें।
 
 एक fair और honest average — **₹5/unit** — लेकर चलते हैं:
 
@@ -74,7 +74,7 @@ Chandigarh में JERC का domestic tariff tiered है — सबसे 
 | Running cost per km | **\~₹0.17** |
 | Petrol से same distance का खर्च | **₹150–₹200** |
 
-यानी जहाँ petrol scooter पर ₹150-200 लगेंगे, वहाँ electric scooter पर **₹10**। यह कोई estimate नहीं — यह real math है।
+यानी जहाँ petrol scooter पर करीब ₹135–175 लगेंगे, वहाँ electric scooter पर **₹10**। (₹101.54 प्रति लीटर petrol, 35–45 km प्रति लीटर पर।)
 
 और अगर तुम्हारे घर में बिजली का use कम है और lower slab मिलती है, तो खर्च इससे भी कम होगा।
 

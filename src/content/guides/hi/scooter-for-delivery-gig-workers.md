@@ -7,7 +7,7 @@ heroImage: "/images/scooter-for-delivery-gig-workers-hi-hero.webp"
 author: "rajinder-singh"
 reviewedBy: "rajinder-singh"
 datePublished: 2026-06-14
-dateModified: 2026-06-14
+dateModified: 2026-12-19
 tags: ["Buying Guide", "low-speed", "Tricity"]
 draft: false
 ---
@@ -37,7 +37,7 @@ Central Motor Vehicles Rules (CMVR) के मुताबिक़ एक scoot
 
 Delivery काम में सबसे बड़ा दर्द है **running cost**। petrol scooter पर रोज़ 60 km चलाएं तो महीने में ₹1,500-2,000 या उससे भी ज़्यादा सिर्फ़ fuel पर जाते हैं।
 
-JERC (Joint Electricity Regulatory Commission) के tariff order के हिसाब से Chandigarh में domestic electricity rate लगभग ₹2.75/unit से शुरू होकर ₹5.40/unit तक जाती है। Mohali में PSPCL का rate पहले 300 units पर लगभग ₹5.40/unit है, और Panchkula (Haryana, UHBVN) भी इसी के आसपास है।
+Chandigarh का 2026-27 का domestic tariff (JERC order, 30 अक्टूबर 2025) पहले 100 units पर ₹2.95 से शुरू होकर 400 units से ऊपर ₹5.40 तक जाता है; 301–400 units पर ₹5.00। Mohali (PSPCL) और Panchkula (UHBVN) में बिल अपने राज्य के tariff पर बनता है, इसलिए वहाँ अपने bill पर लिखी दर देखें।
 
 एक fair all-in basis के तौर पर **\~₹5/unit** लें। इस हिसाब से:
 
@@ -46,7 +46,7 @@ JERC (Joint Electricity Regulatory Commission) के tariff order के हि
 - और यह आपको **\~60 km की range** देता है
 - यानी **लगभग ₹0.17 per km**
 
-petrol के लिए उसी 60 km का खर्च होता ₹150-200। यह फ़र्क़ रोज़ का है, महीने का है — और delivery workers के लिए यही असली saving है।
+petrol के लिए उसी 60 km का खर्च होता करीब ₹135–175 (₹101.54 प्रति लीटर, 35–45 km प्रति लीटर)। यह फ़र्क़ रोज़ का है, महीने का है — और delivery workers के लिए यही असली saving है।
 
 *(Source: Zelio official specs + JERC tariff order, June 2026)*
 
@@ -127,7 +127,7 @@ Low-speed scooters की यह सबसे बड़ी सुविधा �
 
 रात को scooter लगाएं, सुबह ready। \~2 units बिजली, \~₹10 का खर्च।
 
-अगर आप Chandigarh के low-usage household हैं, तो lowest slab (\~₹2.75/unit) पर यह और सस्ता पड़ेगा। लेकिन अगर घर में पहले से ज़्यादा बिजली जाती है, तो higher slab apply होगी — इसलिए \~₹5/unit का average fair estimate है।
+अगर आपका घर महीने में 200 units से नीचे रहता है, तो Chandigarh में दर ₹2.95–3.75 प्रति unit है और यह और सस्ता पड़ेगा। ज़्यादा खपत वाले घरों में scooter की units ऊपर के slab में जुड़ती हैं, इसलिए ₹5.00 प्रति unit का हिसाब ठीक बैठता है।
 
 Mohali (PSPCL) और Panchkula (UHBVN) में rate लगभग ₹5.40/unit के आसपास है — फिर भी petrol के मुक़ाबले बहुत सस्ता।
 
@@ -151,7 +151,7 @@ Low-speed scooters का फ़ायदा subsidy नहीं है। इ�
 |---|---|---|
 | Licence चाहिए | हाँ | नहीं (CMVR) |
 | RTO registration | हाँ | नहीं |
-| Running cost (per km) | \~₹2.5–3.3 | \~₹0.17 |
+| Running cost (per km) | \~₹2.25–2.90 | \~₹0.17 |
 | Ghar pe charge | नहीं | हाँ |
 | Top speed | 60+ km/h | 25 km/h |
 | Highway use | हाँ | नहीं |

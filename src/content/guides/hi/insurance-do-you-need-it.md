@@ -7,7 +7,7 @@ heroImage: "/images/insurance-do-you-need-it-hi-hero.webp"
 author: "rajinder-singh"
 reviewedBy: "rajinder-singh"
 datePublished: 2026-06-14
-dateModified: 2026-06-14
+dateModified: 2026-12-19
 tags: ["Rules", "low-speed", "Tricity"]
 draft: false
 ---
@@ -101,7 +101,7 @@ Low-speed scooters की कीमत ₹45,000 से ₹77,000 के बी�
 
 एक low-speed electric scooter का full charge लगभग 2 units बिजली लेता है। Tricity में all-in बिजली दर लगभग ₹5 per unit मानें तो एक full charge का खर्च करीब ₹10। इससे लगभग 60 km की range मिलती है — यानी **₹0.17 per km।**
 
-वही 60 km petrol से तय करें तो ₹150-200 का petrol लगता है।
+वही 60 km petrol से तय करें तो करीब ₹135–175 का petrol लगता है (₹101.54 प्रति लीटर, 35–45 km प्रति लीटर)।
 
 (यह आंकड़े Zelio official specs और JERC/JERC tariff order के हिसाब से हैं — नीचे sources देखें।)
 

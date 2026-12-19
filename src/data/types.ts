@@ -59,7 +59,7 @@ export interface LicenceRegistration {
 }
 
 export interface ChandigarhDomesticTariff {
-  tiered: string;
+  slabs_fy2026_27: string;
   fixed_charge_note: string;
   effective_from: string;
   order: string;
