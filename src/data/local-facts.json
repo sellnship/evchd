@@ -4,7 +4,6 @@
     "lastVerified": "2026-06",
     "region": "Tricity (Chandigarh, Mohali, Panchkula)"
   },
-
   "licence_registration": {
     "low_speed_exemption": {
       "criteria": "Top speed 25 km/h or less AND motor 250W or less (continuous rated). BOTH conditions must be met.",
@@ -43,31 +42,28 @@
       "note": "Central CMVR rules apply identically across all three. State transport departments apply them on the ground, so day-to-day enforcement can differ slightly between UT/Punjab/Haryana. Always direct readers to confirm with their local RTO."
     }
   },
-
   "electricity_tariff": {
     "running_cost_basis_inr": 5,
-    "basis_note": "Use ~Rs 5 per unit as the realistic all-in basis for running-cost math (mid-slab energy charge plus the fixed charge and electricity duty). Low-usage homes on the lowest slab pay less, so treat ~Rs 5/unit as a fair, slightly conservative average — not a ceiling. Never quote the lowest slab alone as the running cost.",
+    "basis_note": "Use Rs 5.00 per unit for running-cost math: it is the CPDL FY 2026-27 rate for 301-400 units, and a scooter's extra units land at the top of a household bill. Homes that stay under 200 units a month pay less (Rs 2.95-3.75).",
     "chandigarh_domestic": {
-      "tiered": "Chandigarh's JERC domestic tariff is tiered: roughly Rs 2.75/unit at the lowest slab, around Rs 4.80/unit for 151-400 units, and about Rs 5.40/unit above 400 units. Lower-usage households genuinely pay less, but a typical all-in rate lands near Rs 5/unit.",
-      "fixed_charge_note": "Approx Rs 20-30 per kW per month plus a small electricity duty per unit",
-      "effective_from": "1 November 2025",
-      "order": "JERC five-year tariff order (FY 2025-26 to 2029-30), first order after CPDL privatisation",
-      "source": "Joint Electricity Regulatory Commission (JERC) / Chandigarh Power Distribution Ltd; The Tribune, Oct/Nov 2025"
+      "slabs_fy2026_27": "Rs 2.95 (0-100 units), Rs 3.75 (101-200), Rs 4.80 (201-300), Rs 5.00 (301-400), Rs 5.40 (above 400) per unit",
+      "fixed_charge_note": "Rs 30 per kW per month (FY 2026-27); fuel-cost adjustment and electricity duty are added on the bill",
+      "effective_from": "FY 2026-27 rates apply from 1 April 2026 (order effective 1 November 2025)",
+      "order": "JERC multi-year tariff order for CPDL, Petition 150/2025, dated 30 October 2025 (FY 2025-26 to FY 2029-30)",
+      "source": "https://www.chandigarhpower.com/CPDLDOC/Approved_Tariff_Schedule.pdf (checked 19 Dec 2026)"
     },
-    "mohali_pspcl_inr": "Around Rs 5.40 per unit for the first 300 units (PSPCL, Punjab).",
-    "panchkula_haryana_note": "Panchkula (Haryana, UHBVN) domestic tariff is comparable to the others.",
-    "local_hook": "Chandigarh's lowest slab (~Rs 2.75/unit) rewards modest domestic use, but heavier use climbs toward Rs 5.40/unit, and Mohali (PSPCL) and Panchkula (Haryana) sit around Rs 5.40/unit too. Use ~Rs 5/unit as an honest all-in basis: even at that rate a low-speed EV runs at roughly Rs 0.17/km — a fraction of petrol. The ownable point is 'lower slabs are cheaper', not 'Chandigarh is far cheaper than across the border'."
+    "mohali_pspcl_inr": "Mohali is billed on the PSPCL (PSERC) tariff; Punjab domestic connections also get free units each month under the state scheme. Not verified against the official schedule: tell readers to use their own bill.",
+    "panchkula_haryana_note": "Panchkula is billed on the UHBVN (HERC) tariff, which depends on sanctioned load. Not verified against the official schedule: tell readers to use their own bill.",
+    "local_hook": "Chandigarh's 2026-27 slabs run from Rs 2.95 to Rs 5.40 a unit. At Rs 5.00 a unit a low-speed scooter costs about Rs 0.17 a km, against about Rs 2.25 a km for a petrol scooter at Rs 101.54 a litre and 45 km a litre."
   },
-
   "charging_cost": {
     "full_charge_units": "~2",
     "full_charge_cost_inr": "10",
     "per_km_inr": 0.17,
-    "petrol_equivalent_for_same_distance_inr": "150-200",
-    "worked_example": "At about Rs 5 per unit all-in, a ~2-unit full charge costs roughly Rs 10, which works out to about Rs 0.17 per km over a ~60 km range — versus Rs 150-200 of petrol for the same distance.",
-    "source": "Zelio official + EV India guidance; Chandigarh JERC tariff; June 2026"
+    "petrol_equivalent_for_same_distance_inr": "about 135",
+    "worked_example": "At Rs 5.00 a unit, a ~2-unit full charge costs about Rs 10, about Rs 0.17 per km over ~60 km. The same 60 km on petrol costs about Rs 135 (Rs 101.54 a litre, 45 km a litre).",
+    "source": "CPDL FY 2026-27 tariff (JERC order 30 Oct 2025); petrol price in Chandigarh, early Dec 2026; mileage 45 km/l assumed; checked 19 Dec 2026"
   },
-
   "subsidies": {
     "pm_e_drive": {
       "scheme": "PM E-DRIVE (successor to FAME-II), Ministry of Heavy Industries",
@@ -84,7 +80,6 @@
       "note": "Punjab's own EV policy incentives have been intermittent / not consistently notified. Confirm current live status before relying on it for high-speed-vertical content."
     }
   },
-
   "value_proposition_split": {
     "low_speed_current": {
       "angle": "Avoid the costs",

@@ -7,7 +7,7 @@ heroImage: "/images/used-electric-scooter-buying-guide-hero.webp"
 author: "rajinder-singh"
 reviewedBy: "rajinder-singh"
 datePublished: 2026-06-23
-dateModified: 2026-06-23
+dateModified: 2026-12-19
 tags: ["Buying Guide", "low-speed", "Tricity"]
 draft: false
 ---
@@ -114,7 +114,7 @@ Used low-speed scooters in the Tricity informal market often change hands with j
 
 The operating cost advantage of a low-speed EV does not change much between new and used — it depends on the battery capacity and the electricity tariff, both of which remain the same.
 
-Per the JERC tariff order effective 1 November 2025, Chandigarh's domestic tariff runs from around Rs 2.75 per unit at the lowest slab to around Rs 5.40 per unit above 400 units. Mohali (PSPCL, Punjab) sits around Rs 5.40 per unit for the first 300 units. Panchkula (Haryana, UHBVN) is comparable. Using around Rs 5 per unit as a realistic all-in average across slabs and fixed charges, a full charge on a typical low-speed scooter uses around 2 units and costs around Rs 10. That works out to around Rs 0.17 per km over a real-world range of around 60 km — against Rs 150–200 of petrol for the same distance.
+Chandigarh's domestic tariff for 2026-27 (JERC order of 30 October 2025) runs from ₹2.95 a unit for the first 100 units to ₹5.40 above 400 units, with ₹5.00 for 301–400 units. Mohali (PSPCL) and Panchkula (UHBVN) bill on their own state tariffs, so check the rate on your own bill there. At ₹5.00 a unit, a full charge on a typical low-speed scooter uses around 2 units and costs around Rs 10. That works out to around Rs 0.17 per km over a real-world range of around 60 km — against about Rs 135–175 of petrol for the same distance (₹101.54 a litre, 35–45 km a litre).
 
 The arithmetic on a used unit is the same, provided the battery is still healthy enough to take a full charge.
 

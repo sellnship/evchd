@@ -7,7 +7,7 @@ heroImage: "/images/scooter-for-seniors-homemakers-hero.webp"
 author: "rajinder-singh"
 reviewedBy: "rajinder-singh"
 datePublished: 2026-06-14
-dateModified: 2026-06-14
+dateModified: 2026-12-19
 tags: ["Buying Guide", "low-speed", "Tricity"]
 draft: false
 ---
@@ -38,7 +38,7 @@ The low seat height and fully gearless throttle make it accessible to riders who
 
 ## What it costs to run
 
-Per the JERC tariff order effective 1 November 2025 (covering FY 2025-26 to 2029-30, the first order after Chandigarh Power Distribution Ltd took over supply), Chandigarh domestic electricity runs from roughly Rs 2.75 per unit at the lowest consumption slab to about Rs 5.40 per unit above 400 units. Mohali falls under PSPCL, Punjab, where the rate is around Rs 5.40 per unit for the first 300 units. Panchkula (UHBVN, Haryana) is comparable to the others.
+Chandigarh's domestic tariff for 2026-27 (JERC order of 30 October 2025) runs from ₹2.95 a unit for the first 100 units to ₹5.40 above 400 units, with ₹5.00 for 301–400 units. Mohali (PSPCL) and Panchkula (UHBVN) bill on their own state tariffs, so check the rate on your own bill there.
 
 A fair all-in basis for running-cost calculations, accounting for the fixed charge and electricity duty as well as the energy charge, is approximately Rs 5 per unit. A full charge on a typical low-speed scooter uses about 2 units, costing roughly Rs 10. Over a rated range of around 60 km, that works out to approximately Rs 0.17 per kilometre. If you are on a lower slab in Chandigarh, your actual cost will be less — but Rs 0.17 per km is an honest and slightly conservative number to plan around.
 

@@ -7,7 +7,7 @@ heroImage: "/images/monsoon-safety-rain-hero.webp"
 author: "rajinder-singh"
 reviewedBy: "rajinder-singh"
 datePublished: 2026-06-14
-dateModified: 2026-06-14
+dateModified: 2026-12-19
 tags: ["Ownership", "low-speed", "Tricity"]
 draft: false
 ---
@@ -79,7 +79,7 @@ Do not charge the scooter in a location where rainwater can reach the charging s
 - The charging socket on the wall should be on a circuit protected by an ELCB (Earth Leakage Circuit Breaker) or RCD. If your home's parking circuit does not have one, have a licensed electrician add it before the rains. This is not specific to EVs — it applies to any electrical point in a damp location.
 - Do not charge if you have just ridden through flooded water and the undercarriage of the scooter is still wet. Allow it to dry for at least thirty minutes in a ventilated spot before connecting the charger.
 - Use only the charger supplied with the scooter or a replacement sourced from an authorised Zelio service centre. Third-party chargers with incorrect voltage output are a fire risk, and this risk increases with humidity.
-- The running cost of a full charge — at roughly two units of electricity, and at the approximate all-in rate of Rs 5 per unit under the JERC tariff for Chandigarh domestic consumers (or the comparable PSPCL rate in Mohali) — works out to around Rs 10 per full charge, or about Rs 0.17 per kilometre over a 60 km range. That calculation does not change in the monsoon, but a damaged charger or water-damaged controller will cost far more to repair than the cumulative savings from a season's charging.
+- The running cost of a full charge — at roughly two units of electricity, and at Rs 5.00 a unit, Chandigarh's 2026-27 domestic rate for 301–400 units — works out to around Rs 10 per full charge, or about Rs 0.17 per kilometre over a 60 km range. That calculation does not change in the monsoon, but a damaged charger or water-damaged controller will cost far more to repair than the cumulative savings from a season's charging.
 
 ---
 
@@ -141,8 +141,7 @@ Under the CMVR, low-speed scooters that meet the 250 W and 25 km/h criteria are 
 ## Sources
 
 - Central Motor Vehicles Rules (CMVR): low-speed electric vehicle exemption criteria (250 W motor, 25 km/h top speed), verified June 2026
-- Joint Electricity Regulatory Commission (JERC) five-year tariff order (FY 2025–26 to 2029–30), effective 1 November 2025, via Chandigarh Power Distribution Ltd; reported in *The Tribune*, October/November 2025
-- PSPCL domestic tariff (Mohali / Punjab), approximately Rs 5.40 per unit for the first 300 units
+- JERC tariff order for CPDL, Petition 150/2025, 30 October 2025 ([approved tariff schedule](https://www.chandigarhpower.com/CPDLDOC/Approved_Tariff_Schedule.pdf)), checked 19 December 2026
 - Zelio E-Mobility official specifications (zelioebikes.com) and trade listings, verified June 2026: battery types, charge times, running cost calculation
 - EV India guidance on running costs, cross-referenced with JERC tariff, June 2026
 

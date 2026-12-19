@@ -1,50 +1,73 @@
 ---
-title: "Chandigarh and Punjab keep the 100% road-tax exemption on electric two-wheelers in 2026"
-description: "EVs attract zero road tax across the Tricity in 2026 — but if you're buying a licence-free scooter, your road tax was already nil. Here's what the exemption actually changes."
+title: "Road tax on electric two-wheelers: Chandigarh vs Punjab vs Haryana (December 2026)"
+description: "All three Tricity jurisdictions now waive road tax on a new registered electric scooter, but on different terms and end dates. Chandigarh's cash subsidy has ended. Here is each rule with its source."
 category: "Policy"
 lang: "en"
 heroImage: "/images/sector-road.webp"
 author: "rajinder-singh"
 reviewedBy: "rajinder-singh"
 datePublished: 2026-06-14
-dateModified: 2026-12-05
-tags: ["policy", "road tax", "registration", "Chandigarh", "Punjab"]
+dateModified: 2026-12-19
+tags: ["policy", "road tax", "registration", "Chandigarh", "Punjab", "Haryana"]
 draft: false
 ---
 
-Electric two-wheelers continue to attract a 100% road-tax exemption across the Tricity in 2026: both Chandigarh and Punjab waive road tax on EVs. The practical effect is that an electric scooter pays **₹0 road tax** in Chandigarh and Mohali — **even when it is registered**. (Panchkula buyers should confirm the current Haryana position with their local RTO, as state treatment can differ.)
+**Short answer:** a new, **registered** electric two-wheeler pays **no road tax** in Chandigarh, Mohali (Punjab) or Panchkula (Haryana) as of 19 December 2026. The three waivers come from different notifications, though, and they have different end dates and conditions. A **licence-free low-speed scooter** is not registered at all, so none of this changes its price.
 
-## What this changes — and what it doesn't
+## The three rules side by side
 
-The exemption matters most for buyers of **registered** electric two-wheelers: the higher-speed EVs that do go through the RTO. For them, the waiver is a real, confirmable saving.
+| | Chandigarh (UT) | Mohali (Punjab) | Panchkula (Haryana) |
+|---|---|---|---|
+| Road tax on a new electric two-wheeler | Exempt | Exempt | Exempt (100% motor vehicle tax exemption) |
+| Valid until | 17 March 2028 | End of Punjab's EV policy period; reported as 20 February 2027 | No end date announced |
+| Condition | Bought and registered in Chandigarh | Registered in Punjab | Pure electric, up to ₹30 lakh ex-showroom, bought and registered in Haryana |
+| Cash purchase subsidy | **Ended** for purchases after 25 September 2026 | Not covered here: check before you rely on it | None for two-wheelers |
+| Registration certificate fee | Waived (central rule, below) | Waived (central rule and Punjab notification) | Waived (central rule, below) |
 
-For a **licence-free low-speed scooter**, it changes nothing — because that scooter never pays road tax in the first place. A model that meets both conditions under the Central Motor Vehicles Rules — a top speed of **25 km/h or less** AND a continuous motor of **250W or less** — is exempt from RTO registration entirely. No registration, no green number plate, no road tax to begin with.
+Everywhere in India, a 2 August 2021 notification from the Ministry of Road Transport and Highways exempts battery-operated vehicles from the fee for issuing or renewing a registration certificate and for assigning a registration mark. You still pay for the high-security number plate, and insurance is separate.
 
-So if a salesperson presents the "100% road-tax exemption" as a special reason to buy a low-speed scooter, treat it with care: your road tax was already nil. The genuine recurring saving on a licence-free scooter is the **mandatory insurance you skip (~₹1,500–3,000 a year)** plus low running costs — not road tax or registration fees.
+## Chandigarh
 
-## What it means for a Tricity low-speed EV buyer
+The UT Transport Department's notification exempts all battery-operated vehicles from road tax for five years, from **18 March 2023 to 17 March 2028**. The UT normally charges road tax as a percentage of the vehicle's price, so on a registered scooter the waiver is a real saving.
 
-- **Buying licence-free (≤25 km/h, ≤250W):** you already pay ₹0 road tax and skip registration — the 2026 exemption doesn't change your maths.
-- **Buying a registered/faster EV:** the 100% road-tax exemption is a real saving worth confirming at your RTO.
-- **Either way:** confirm the motor is rated ≤250W (continuous) and the top speed ≤25 km/h on the dealer's spec sheet before assuming a scooter is licence-free.
+The **cash subsidy** under the Chandigarh EV Policy 2022 was discontinued for purchases after **25 September 2026**. The road-tax and registration-fee waivers continue, but only for EVs both bought and registered in Chandigarh. Read our explainer on [the end of the cash subsidy](/blog/chandigarh-ends-ev-cash-subsidy/).
 
-## If you're buying a registered EV
+## Mohali (Punjab)
 
-The road-tax waiver is one line on the on-road price, not the whole of it. A registered electric two-wheeler still goes through the RTO, carries a number plate and needs valid motor insurance (third-party cover is mandatory). When you compare quotes:
+Punjab's Sectoral Policies 2026, notified after the Council of Ministers met on 7 March 2026, state two things:
 
-- **Ask for the on-road breakup in writing.** It should list the ex-showroom price, insurance, registration-related charges and road tax separately, with road tax shown as ₹0 in Chandigarh and Mohali.
-- **Check which waivers apply on the date you register.** EV incentives are set by notifications that can be revised. Confirm the position at your RTO or on the state transport department's website rather than relying on a past quote.
-- **Compare like with like.** Two dealers' "on-road" figures can include different insurance covers and accessories. Line the components up before deciding which deal is cheaper.
+- EVs are exempt from the new-registration fee, in line with Transport Department notification 10/43/2018-2T2 of 10 April 2023.
+- Road tax on all EVs registered in Punjab is exempt during the policy period.
 
-## Panchkula buyers
+Trade reports give the end of that period as **20 February 2027**. If you plan to register after that date, check the position at your RTO first.
 
-Panchkula falls under Haryana's transport department, and its treatment of EVs isn't the same instrument as Chandigarh's or Punjab's. If you live in Panchkula, or will register a vehicle there, confirm the current road-tax position with the Panchkula RTO before you rely on a ₹0 figure.
+## Panchkula (Haryana)
 
-## Why the low-speed point matters
+On 28 July 2026 the Haryana Cabinet approved a **100% motor vehicle tax exemption** on new pure electric two-wheelers, three-wheelers and four-wheelers with an ex-showroom price up to ₹30 lakh, bought and registered in Haryana. Press reports say it has applied to registrations since 21 August 2026. We have not yet seen the gazette notification, so confirm the position at the Panchkula RTO when you register.
 
-Road-tax waivers are often used in sales pitches as a reason to buy now. For a licence-free scooter that pitch is empty: the saving was never there to lose, because exempt scooters aren't registered at all. Judge a low-speed scooter on range, battery type, build and after-sales support instead.
+## What this means for a low-speed scooter
+
+A scooter that qualifies under Rule 2(u) of the Central Motor Vehicles Rules is not deemed a motor vehicle. To qualify it must be:
+
+- under 250 W on the 30-minute rating
+- under 25 km/h
+- 60 kg or less without its battery
+- certified by a testing agency
+
+Such a scooter is **never registered**, so it never paid road tax. If a seller pitches the road-tax waiver as a reason to buy a low-speed model, the saving isn't real. See [the full licence rule](/guides/escooter-licence/).
+
+## Checklist before you register a high-speed EV
+
+- [ ] Ask for the on-road price breakup in writing, with road tax shown as ₹0.
+- [ ] Register where you live and bought the scooter: all three waivers require local registration.
+- [ ] Punjab: register before the policy period ends (reported as 20 February 2027), or re-check after it.
+- [ ] Haryana: check the price is under ₹30 lakh ex-showroom (any scooter is) and ask the RTO which notification it is applying.
+- [ ] Compare two dealers' quotes item by item: insurance covers and accessories often differ.
 
 ## Sources
 
-- Chandigarh and Punjab EV policy / state transport notifications — 100% road-tax exemption on electric two-wheelers, 2026.
-- Central Motor Vehicles Rules (CMVR) — low-speed exemption (top speed ≤25 km/h AND motor ≤250W, both required); cross-verified across multiple sources, June 2026.
+- Chandigarh Transport Department notification exempting battery-operated vehicles from road tax, 18 March 2023 to 17 March 2028. Reported in [The Tribune](https://www.tribuneindia.com/news/chandigarh/no-road-tax-for-electric-hybrid-vehicles-in-city-511342/amp). Checked 19 December 2026.
+- End of the Chandigarh EV Policy 2022 cash subsidy for purchases after 25 September 2026, with the road-tax and registration waivers retained. Reported in [NewsBytes](https://www.newsbytesapp.com/news/auto/chandigarh-ends-ev-cash-subsidy-retains-road-tax-registration-waivers/tldr). Checked 19 December 2026.
+- Government of Punjab, [Sectoral Policies 2026](https://investpunjab.gov.in/assets/docs/Sectoral_Policies_2026.pdf) (EV registration fee and road tax). Checked 19 December 2026.
+- Haryana Cabinet decision of 28 July 2026 on motor vehicle tax for EVs. Reported by [ANI](https://aninews.in/news/national/general-news/haryana-grants-motor-vehicle-tax-exemption-on-electric-vehicles-up-to-rs-30-lakh20260728221735/). Gazette notification not yet seen. Checked 19 December 2026.
+- Ministry of Road Transport and Highways notification of 2 August 2021: battery-operated vehicles exempt from registration-certificate and registration-mark fees.

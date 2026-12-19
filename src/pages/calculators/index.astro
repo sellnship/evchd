@@ -11,8 +11,8 @@ const defaultRate = tariff.running_cost_basis_inr; // ~5 (all-in basis)
 const unitsPerCharge = parseFloat(String(charging.full_charge_units).replace(/[^\d.]/g, '')) || 2; // ~2
 const rangePerCharge = 60; // km — the low-speed class floor (matches models.json)
 const unitsPerKm = +(unitsPerCharge / rangePerCharge).toFixed(5); // ≈0.0333 → ₹0.17/km at ₹5/unit
-const PRESET_LOW = 2.75; // Chandigarh lowest slab
-const PRESET_HIGH = 5.4; // Chandigarh higher slabs / Mohali (PSPCL)
+const PRESET_LOW = 2.95; // Chandigarh lowest slab
+const PRESET_HIGH = 5.4; // CPDL FY 2026-27, above 400 units
 ---
 <BaseLayout
   title="Calculators — EV Chandigarh"
@@ -39,8 +39,8 @@ const PRESET_HIGH = 5.4; // Chandigarh higher slabs / Mohali (PSPCL)
           <label for="rc-rate">Electricity rate (₹/unit)</label>
           <input id="rc-rate" type="number" inputmode="decimal" min="0" step="0.05" value={defaultRate} />
           <div class="calc-presets">
-            <button type="button" data-target="rc-rate" data-rate={PRESET_LOW}>Chandigarh low ₹2.75</button>
-            <button type="button" data-target="rc-rate" data-rate={PRESET_HIGH}>Mohali ₹5.40</button>
+            <button type="button" data-target="rc-rate" data-rate={PRESET_LOW}>Chandigarh 0–100 units ₹2.95</button>
+            <button type="button" data-target="rc-rate" data-rate={PRESET_HIGH}>Chandigarh 400+ units ₹5.40</button>
           </div>
         </div>
         <div class="calc-out">
@@ -60,7 +60,7 @@ const PRESET_HIGH = 5.4; // Chandigarh higher slabs / Mohali (PSPCL)
         </div>
         <div class="calc-field">
           <label for="pe-petrol">Petrol cost (₹/km)</label>
-          <input id="pe-petrol" type="number" inputmode="decimal" min="0" step="0.1" value="2" />
+          <input id="pe-petrol" type="number" inputmode="decimal" min="0" step="0.05" value="2.25" />
         </div>
         <div class="calc-field">
           <label for="pe-rate">Electricity rate (₹/unit)</label>
@@ -90,8 +90,8 @@ const PRESET_HIGH = 5.4; // Chandigarh higher slabs / Mohali (PSPCL)
           <label for="cc-rate">Electricity rate (₹/unit)</label>
           <input id="cc-rate" type="number" inputmode="decimal" min="0" step="0.05" value={defaultRate} />
           <div class="calc-presets">
-            <button type="button" data-target="cc-rate" data-rate={PRESET_LOW}>Chandigarh low ₹2.75</button>
-            <button type="button" data-target="cc-rate" data-rate={PRESET_HIGH}>Mohali ₹5.40</button>
+            <button type="button" data-target="cc-rate" data-rate={PRESET_LOW}>Chandigarh 0–100 units ₹2.95</button>
+            <button type="button" data-target="cc-rate" data-rate={PRESET_HIGH}>Chandigarh 400+ units ₹5.40</button>
           </div>
         </div>
         <div class="calc-field">
@@ -106,9 +106,30 @@ const PRESET_HIGH = 5.4; // Chandigarh higher slabs / Mohali (PSPCL)
       </form>
     </div>
 
-    <p class="calc-foot">
-      Estimates only. Based on a low-speed EV using about {unitsPerCharge} units for a full charge over roughly {rangePerCharge} km, at an all-in ~₹{defaultRate}/unit (Chandigarh's tariff is tiered — ~₹2.75/unit at the lowest slab up to ~₹5.40 above 400 units; Mohali and Panchkula sit around ₹5.40). Verify your own tariff slab and your scooter's real range before relying on a figure.
-    </p>
+    <section class="calc-method prose">
+      <h2>How these numbers are worked out</h2>
+      <p>Each tool multiplies three inputs: the distance you ride, the electricity a low-speed scooter uses per km, and what a unit costs you. Change any input to match your own scooter and bill.</p>
+      <h3>Assumptions (checked 19 December 2026)</h3>
+      <table>
+        <thead><tr><th>Input</th><th>Default</th><th>Where it comes from</th></tr></thead>
+        <tbody>
+          <tr><td>Energy per full charge</td><td>~{unitsPerCharge} units (kWh)</td><td>Typical low-speed pack plus charger losses. For your scooter: battery volts × amp-hours ÷ 1,000, plus about 15% for charging losses.</td></tr>
+          <tr><td>Range per full charge</td><td>{rangePerCharge} km</td><td>Lower end of the low-speed class; real range is often below the brochure (see our <a href="/guides/real-range-vs-brochure/">range guide</a>).</td></tr>
+          <tr><td>Electricity rate</td><td>₹{defaultRate} per unit</td><td>Chandigarh (CPDL) domestic tariff for FY 2026-27, JERC order of 30 October 2025: ₹2.95 (0–100 units), ₹3.75 (101–200), ₹4.80 (201–300), ₹5.00 (301–400), ₹5.40 (above 400), plus a fixed charge of ₹30 per kW a month. A scooter's extra units land at the top of your bill, so we use ₹5.00, the 301–400 slab.</td></tr>
+          <tr><td>Petrol cost per km</td><td>₹2.25</td><td>Petrol at ₹101.54 a litre in Chandigarh (early December 2026) ÷ 45 km per litre, an assumed mileage for a 110 cc scooter. Use your own mileage.</td></tr>
+        </tbody>
+      </table>
+      <p>Mohali (PSPCL) and Panchkula (UHBVN) bill on their own state tariffs, and Punjab domestic connections also get free units each month under the state scheme. If you live there, type the rate from your own bill. Bills also add fuel-cost adjustment and electricity duty, which change month to month.</p>
+      <h3>Worked example</h3>
+      <p>You ride 25 km a day for 30 days: 750 km a month.</p>
+      <ul>
+        <li>Electricity: 750 km × (2 units ÷ 60 km) = 25 units. At ₹5.00 a unit that is <strong>₹125 a month</strong>, about ₹0.17 per km.</li>
+        <li>Petrol: 750 km × ₹2.25 = <strong>about ₹1,690 a month</strong>.</li>
+        <li>Difference: <strong>about ₹1,565 a month</strong>, before servicing costs on either side.</li>
+      </ul>
+      <p>Estimates only, not a quote. See also <a href="/guides/home-charging-cost/">what home charging really costs</a> and <a href="/guides/petrol-vs-ev-scooter-cost/">petrol vs EV running cost</a>.</p>
+      <p class="calc-src">Sources: <a href="https://www.chandigarhpower.com/CPDLDOC/Approved_Tariff_Schedule.pdf" rel="noopener">JERC tariff order for CPDL, Petition 150/2025, 30 Oct 2025 (approved tariff schedule)</a>; petrol price as published by oil-company retail price lists and reported for Chandigarh on 5 December 2026.</p>
+    </section>
   </section>
 
   <style>
@@ -130,6 +151,10 @@ const PRESET_HIGH = 5.4; // Chandigarh higher slabs / Mohali (PSPCL)
     .calc-be { font-size: .9rem; color: var(--ink-soft); }
     .calc-be strong { font-family: "Space Grotesk", sans-serif; color: var(--charge-deep); }
     .calc-foot { margin-top: clamp(22px, 4vw, 34px); max-width: var(--read); font-size: .85rem; color: var(--ink-soft); line-height: 1.55; }
+    .calc-method { margin-top: clamp(32px, 5vw, 52px); max-width: var(--read); }
+    .calc-method table { width: 100%; border-collapse: collapse; font-size: .9rem; }
+    .calc-method th, .calc-method td { border: 1px solid var(--grid); padding: 8px 10px; text-align: left; vertical-align: top; }
+    .calc-src { font-size: .82rem; color: var(--ink-soft); }
     @media (max-width: 900px) { .calc-grid { grid-template-columns: 1fr; } }
   </style>
 </BaseLayout>

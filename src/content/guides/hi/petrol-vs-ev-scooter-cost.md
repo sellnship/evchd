@@ -7,14 +7,14 @@ heroImage: "/images/petrol-vs-ev-scooter-cost-hero.webp"
 author: "rajinder-singh"
 reviewedBy: "rajinder-singh"
 datePublished: 2026-06-15
-dateModified: 2026-06-15
+dateModified: 2026-12-19
 tags: ["Running Costs", "low-speed", "Tricity"]
 draft: false
 ---
 
 ## यह तुलना Tricity में क्यों मायने रखती है
 
-Online मिलने वाली ज़्यादातर petrol-बनाम-EV तुलनाएँ fuel और बिजली के national averages इस्तेमाल करती हैं। वो ग़लत नहीं, पर वो आपकी नहीं हैं। Chandigarh का domestic बिजली tariff — JERC के पाँच-साला order से, 1 November 2025 से लागू — tiered है: सबसे कम slab पर करीब ₹2.75/unit, 151–400 units के लिए करीब ₹4.80, और 400 से ऊपर करीब ₹5.40। Mohali (PSPCL) और Panchkula (Haryana) भी करीब ₹5.40/unit पर हैं। सबसे सस्ता slab चुनने के बजाय यह article हिसाब एक ईमानदार all-in rate — करीब ₹5/unit — पर लगाता है, और फिर भी एक Tricity commuter के लिए साल-एक के नंबर, रुपया-रुपया, EV के पक्ष में रहते हैं।
+Online मिलने वाली ज़्यादातर petrol-बनाम-EV तुलनाएँ fuel और बिजली के national averages इस्तेमाल करती हैं। वो ग़लत नहीं, पर वो आपकी नहीं हैं। Chandigarh का 2026-27 का domestic tariff (JERC order, 30 अक्टूबर 2025) पहले 100 units पर ₹2.95 से शुरू होकर 400 units से ऊपर ₹5.40 तक जाता है; 301–400 units पर ₹5.00। Mohali (PSPCL) और Panchkula (UHBVN) में बिल अपने राज्य के tariff पर बनता है, इसलिए वहाँ अपने bill पर लिखी दर देखें। सबसे सस्ता slab चुनने के बजाय यह article हिसाब ₹5.00 प्रति unit पर लगाता है, वो 301–400 slab जिसमें scooter की extra units आम तौर पर जुड़ती हैं, और फिर भी एक Tricity commuter के लिए साल-एक के नंबर, रुपया-रुपया, EV के पक्ष में रहते हैं।
 
 ---
 
@@ -48,11 +48,11 @@ Insurance पर: CMVR-exempt low-speed scooters के लिए mandatory thir
 
 यहीं local tariff असली कहानी बन जाता है।
 
-**Petrol scooter (100cc):** charging-cost data (manufacturer + EV India guidance, June 2026) के मुताबिक़, जितनी दूरी एक low-speed EV एक full charge में तय करता है, उतनी पर petrol का खर्च करीब Rs 150–200 बैठता है। साल भर में, करीब 25–30 km के मामूली daily commute पर भी, fuel की लागत तेज़ी से जुड़ती है।
+**Petrol scooter (100cc):** Chandigarh में petrol ₹101.54 प्रति लीटर (दिसंबर 2026 की शुरुआत) और 100 cc scooter की 35–45 km प्रति लीटर mileage पर, जितनी 60 km एक low-speed EV एक full charge में चलता है, उस पर petrol करीब Rs 135–175 का लगता है। साल भर में, करीब 25–30 km के मामूली daily commute पर भी, fuel की लागत तेज़ी से जुड़ती है।
 
 **Tricity में low-speed EV:** एक full charge करीब 2 units बिजली लेता है (verified charging data)। करीब Rs 5 प्रति unit के ईमानदार all-in rate पर, एक full charge करीब Rs 10 (Chandigarh के lowest slab पर हों तो कम)। करीब 60 km range पर फैला हुआ, per-km running cost करीब Rs 0.17/km बनता है।
 
-एक ही तुलना में रखें तो: जितनी दूरी petrol में Rs 150–200 की पड़ती है, घर पर charge करने पर बिजली में करीब Rs 10।
+एक ही तुलना में रखें तो: जितनी दूरी petrol में करीब Rs 135–175 की पड़ती है, घर पर charge करने पर बिजली में करीब Rs 10।
 
 **सालाना बिजली की लागत — worked example**
 
@@ -65,7 +65,7 @@ Insurance पर: CMVR-exempt low-speed scooters के लिए mandatory thir
 
 **पूरे Tricity में**
 
-तीनों शहर domestic power पर ज़्यादा दूर नहीं। Chandigarh का tariff tiered है, इसलिए lowest slab (\~Rs 2.75/unit) वाला light-use household कम देता है, जबकि Mohali (PSPCL, पहले 300 units के लिए \~Rs 5.40/unit) और Panchkula (Haryana) थोड़ा ऊपर बैठते हैं। करीब Rs 5/unit all-in पर 7,500 km की सालाना charging cost पूरे इलाक़े में कहीं भी plug करें तो करीब Rs 1,275 है — और Chandigarh के lowest slab पर, और कम। असली local बात यह नहीं कि एक शहर दूसरे से बहुत सस्ता है; बात यह है कि पूरे Tricity में charging petrol की लागत का एक छोटा हिस्सा ही रहती है।
+तीनों शहर domestic power पर ज़्यादा दूर नहीं। Chandigarh का tariff tiered है, इसलिए जो घर महीने में 200 units से नीचे रहता है वह ₹2.95–3.75 प्रति unit देता है; Mohali और Panchkula अपने राज्य के tariff पर बिल करते हैं। ₹5.00 प्रति unit पर 7,500 km की सालाना charging cost पूरे इलाक़े में कहीं भी plug करें तो करीब Rs 1,275 है — और Chandigarh के lowest slab पर, और कम। असली local बात यह नहीं कि एक शहर दूसरे से बहुत सस्ता है; बात यह है कि पूरे Tricity में charging petrol की लागत का एक छोटा हिस्सा ही रहती है।
 
 ---
 
@@ -115,9 +115,9 @@ Petrol scooters को नियमित अंतराल पर engine oil c
 
 ## स्रोत
 
-- **JERC five-year tariff order (FY 2025-26 to 2029-30):** Chandigarh domestic tariff tiered — करीब Rs 2.75/unit (lowest slab), \~Rs 4.80 for 151–400 units, \~Rs 5.40 above 400 — 1 November 2025 से लागू; यहाँ all-in basis के तौर पर \~Rs 5/unit लिया गया। JERC / Chandigarh Power Distribution Ltd; The Tribune, Oct/Nov 2025।
+- **CPDL के लिए JERC tariff order (Petition 150/2025, 30 अक्टूबर 2025):** FY 2026-27 domestic slabs ₹2.95 / 3.75 / 4.80 / 5.00 / 5.40 प्रति unit, fixed charge ₹30 प्रति kW प्रति माह। [Approved tariff schedule](https://www.chandigarhpower.com/CPDLDOC/Approved_Tariff_Schedule.pdf), 19 दिसंबर 2026 को जाँचा।
 - **PSPCL domestic tariff (Mohali, Punjab):** \~Rs 5.40 प्रति unit (पहले 300 units); Panchkula (Haryana) comparable। तुलना के लिए।
-- **Charging cost data:** \~2 units per full charge; \~Rs 10 per charge at \~Rs 5/unit; Rs 0.17/km running cost; उतनी ही दूरी पर Rs 150–200 petrol equivalent। Manufacturer + EV India guidance, June 2026।
+- **Charging और petrol का आधार:** एक full charge में ~2 units (~60 km); Chandigarh में petrol ₹101.54 प्रति लीटर, दिसंबर 2026 की शुरुआत; 100 cc scooter की mileage 35–45 km प्रति लीटर मानी गई।
 - **Low-speed vehicle exemption:** Top speed 25 km/h या कम AND motor 250 W या कम (continuous rated) — दोनों ज़रूरी। न licence, न RTO registration, न road tax, न mandatory insurance। CMVR; कई sources से cross-verified, June 2026।
 - **Insurance saving:** ~Rs 1,500–3,000 प्रति वर्ष (avoided mandatory third-party cover)। registration-specific saving मामूली एकमुश्त (plate ~Rs 400–500 + processing); Tricity में EV पर road tax registered होने पर भी Rs 0 (Chandigarh & Punjab 100% EV road-tax छूट, 2026)।
 - **PM E-DRIVE:** PM E-DRIVE portal (pmedrive.heavyindustries.gov.in) + trade press, June 2026। Low-speed CMVR-exempt scooters पर लागू नहीं।

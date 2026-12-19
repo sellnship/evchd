@@ -20,7 +20,6 @@ export const NOINDEX_EN = new Set([
   '/blog/ev-battery-reuse-recycling/', // generic; reindex once local recycler data is added
   '/compare/',      // hub with no explanatory text
   '/news/',         // hub with a single item after the merges
-  '/calculators/',  // until method, assumptions and a worked example are on the page
 ]);
 
 const withSlash = (p) => (p.endsWith('/') ? p : `${p}/`);

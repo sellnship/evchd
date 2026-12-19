@@ -7,7 +7,7 @@ heroImage: "/images/real-range-vs-brochure-hi-hero.webp"
 author: "rajinder-singh"
 reviewedBy: "rajinder-singh"
 datePublished: 2026-06-14
-dateModified: 2026-06-14
+dateModified: 2026-12-19
 tags: ["Running Costs", "low-speed", "Tricity"]
 draft: false
 ---
@@ -112,13 +112,13 @@ Zelio के data के मुताबिक़, रोज़ 60 km से ऊ
 
 ## Ghar pe charging — range का हिसाब
 
-एक full charge में roughly 2 units (kWh) बिजली लगती है। JERC के tariff order के हिसाब से Chandigarh में domestic rate लगभग ₹2.75/unit से शुरू होकर ₹5.40/unit तक जाती है। Mohali में PSPCL का rate लगभग ₹5.40/unit है, और Panchkula (Haryana, UHBVN) भी इसी range में है।
+एक full charge में roughly 2 units (kWh) बिजली लगती है। Chandigarh का 2026-27 का domestic tariff (JERC order, 30 अक्टूबर 2025) पहले 100 units पर ₹2.95 से शुरू होकर 400 units से ऊपर ₹5.40 तक जाता है; 301–400 units पर ₹5.00। Mohali (PSPCL) और Panchkula (UHBVN) में बिल अपने राज्य के tariff पर बनता है, इसलिए वहाँ अपने bill पर लिखी दर देखें।
 
 एक honest all-in average लें तो लगभग **₹5/unit** — मतलब **एक full charge का खर्च लगभग ₹10**।
 
 अगर range 60 km है, तो per km cost होती है लगभग **₹0.17/km**।
 
-उसी दूरी का petrol scooter से हिसाब? **₹150-200** का पेट्रोल।
+उसी दूरी का petrol scooter से हिसाब? **करीब ₹135–175** का पेट्रोल (₹101.54 प्रति लीटर, 35–45 km प्रति लीटर)।
 
 यह फ़र्क़ real है — हर महीने, हर साल।
 

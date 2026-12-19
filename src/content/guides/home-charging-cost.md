@@ -1,6 +1,6 @@
 ---
 title: "Charging an electric scooter at home in the Tricity: what it really costs"
-description: "A full overnight charge is roughly ₹10 — about two units at an all-in rate of around ₹5 per unit. Here's the math, the tiered tariff, and how the Tricity compares."
+description: "A full charge of a low-speed scooter uses about 2 units. On Chandigarh's 2026-27 tariff that is ₹6–11, depending on your slab. Here is the slab table, the method and a monthly worked example."
 category: "Charging"
 heroImage: "/images/home-charging-cost-hero.webp"
 author: "rajinder-singh"
@@ -11,77 +11,70 @@ tags: ["charging", "running cost", "electricity tariff", "Chandigarh", "Mohali"]
 draft: false
 ---
 
-You don't need a special charger or a special connection. A low-speed electric scooter charges from an ordinary 5A wall socket — the same one your phone uses — and the cost is small enough that most owners stop thinking about it. Here's exactly what "small" means.
+**Short answer:** a full charge of a low-speed electric scooter uses about **2 units (kWh)**. On Chandigarh's 2026-27 domestic tariff, that costs **₹6 to ₹11**, depending on which slab your household's extra units fall into. Most homes should plan on about **₹10 a charge**, which is roughly **₹0.17 a km**. You need no new connection: the scooter's own charger plugs into an ordinary earthed socket.
 
-## A full charge: about two units
+## Chandigarh's domestic tariff for 2026-27
 
-A typical low-speed scooter draws roughly **two units (kWh)** for a full charge from empty. What those units cost depends on your domestic tariff slab.
+The Joint Electricity Regulatory Commission (JERC) set Chandigarh Power Distribution Ltd's (CPDL) tariff for five years in its order of 30 October 2025. These are the domestic (LTDS-II) rates for FY 2026-27:
 
-In **Chandigarh**, the JERC domestic tariff (effective 1 November 2025) is **tiered**:
+| Units used in a month | Energy charge per unit | One 2-unit charge costs |
+|---|---|---|
+| 0–100 | ₹2.95 | ₹5.90 |
+| 101–200 | ₹3.75 | ₹7.50 |
+| 201–300 | ₹4.80 | ₹9.60 |
+| 301–400 | ₹5.00 | ₹10.00 |
+| Above 400 | ₹5.40 | ₹10.80 |
 
-- around **₹2.75 per unit** at the lowest slab
-- around **₹4.80 per unit** for 151–400 units
-- around **₹5.40 per unit** above 400 units
+On top of the energy charge there is a **fixed charge of ₹30 per kW of sanctioned load a month**. A scooter doesn't change your sanctioned load, so this charge stays the same. The bill also adds a fuel-cost adjustment and electricity duty, and both can change from month to month.
 
-On top of the per-unit energy charge there's a small fixed charge (roughly ₹20–30 per kW per month) and an electricity duty. So rather than quote the cheapest slab, it's honest to work the running-cost maths on an **all-in rate of about ₹5 per unit** — a fair, slightly conservative average. Low-usage homes sitting on the lowest slab genuinely pay less.
+## Which slab applies to your scooter
 
-At that all-in rate, a **\~2-unit charge costs roughly ₹10** (less if you're on the lowest slab).
+The scooter's units are added on top of what your home already uses, so they are charged at the **highest** slab your bill reaches.
 
----
+- **Your home uses about 150 units a month.** The scooter's extra 25 units fall in the 101–200 slab, at ₹3.75 each.
+- **Your home uses about 350 units a month,** which is common in summer with air-conditioning. The extra units cost ₹5.00 each, and some may cross into the ₹5.40 slab.
 
-## Per kilometre, and against petrol
-
-That works out to about **₹0.17 per km** to run a low-speed EV — a \~₹10 charge spread over a roughly 60 km range. The same distance on a petrol scooter costs in the region of **₹2.5–3.3 per km**.
-
-Put concretely: a full overnight charge of roughly **₹10** moves you about as far as **₹150–200** of petrol would. That gap is the whole running-cost case for an EV, and it compounds every single day.
-
----
-
-## How the Tricity compares
-
-Here's a detail you won't find on a national spec sheet. Chandigarh's domestic tariff is tiered, so a modest-use household on the lowest slab (\~₹2.75/unit) pays noticeably less than a heavy user climbing toward ₹5.40/unit.
-
-Across the border, **Mohali** (PSPCL, Punjab) sits around **₹5.40/unit** for the first 300 units, and **Panchkula** (Haryana) is broadly comparable. So the three cities are not far apart on a typical bill — the real, ownable point is that Chandigarh's lower slabs reward light domestic use, not that it's dramatically cheaper than its neighbours. Either way, at roughly ₹5 per unit all-in the running cost stays a fraction of petrol.
-
----
-
-## A worked example
-
-Ride 30 km a day, every day:
-
-- **EV:** \~₹5/day (30 km × ₹0.17) → about **₹150 a month**
-- **Petrol:** \~₹60–90/day → **₹1,800–2,700 a month**
-
-Even at the conservative end, that's well over a thousand rupees a month back in your pocket — before you count oil changes, servicing and the price of the fuel itself rising.
+To find your slab, look at the "units consumed" line on your last few bills. Add the scooter's monthly units from the table below and see where the total lands. That is why we use **₹5.00 a unit** as the planning figure: it is honest for most homes and errs on the high side for light users.
 
 ## What charging adds to your monthly bill
 
-The useful way to think about it is in units added per month. A low-speed scooter uses roughly **2 units for about 60 km**, which is about one unit for every 30 km you ride. Over a 30-day month that works out to:
+A low-speed scooter uses about 2 units for roughly 60 km, which is about one unit every 30 km. Over a 30-day month:
 
-| Daily distance | Units added a month | Cost at ~₹5/unit |
-|---|---|---|
-| 20 km | ~20 units | ~₹100 |
-| 30 km | ~30 units | ~₹150 |
-| 50 km | ~50 units | ~₹250 |
+| Daily distance | Units added a month | Extra cost at ₹5.00 a unit | Same distance on petrol |
+|---|---|---|---|
+| 20 km | ~20 units | ~₹100 | ~₹1,350 |
+| 30 km | ~30 units | ~₹150 | ~₹2,030 |
+| 50 km | ~50 units | ~₹250 | ~₹3,385 |
 
-These are the extra units on top of what your household already uses. The tariff is tiered, so the units that matter are the ones at the **top** of your bill. If your home usually lands just under a slab boundary, say around 150 units, the scooter's 20–50 units may fall into the next slab (about ₹4.80/unit) rather than the cheapest one. That is exactly why we use ~₹5/unit as the planning figure: it stays honest whichever slab the extra units land in.
+The petrol column assumes ₹101.54 a litre, the Chandigarh price in early December 2026, and 45 km a litre for a 110 cc scooter. If your scooter does fewer km a litre, petrol costs you more.
 
-## How to check your own slab
+## Worked example
 
-Look at the last few months of your electricity bill and note the total units consumed. Compare that with the slab bands above. If you're comfortably inside the lowest slab even after adding the scooter's monthly units, your real cost will sit below our estimate. If you're already a heavy user, expect something close to ₹5.40/unit for the extra units.
+Riya rides 25 km a day to college and back, so she covers 750 km a month.
 
-## A quick checklist before you plug in
+1. **Electricity used:** 750 km ÷ 30 km per unit = **25 units**.
+2. **Her slab:** her family's bill is usually around 260 units, so the scooter's 25 units land in the 201–300 slab at ₹4.80.
+3. **Cost:** 25 × ₹4.80 = **₹120 a month**.
+4. **Petrol:** the same 750 km at 45 km a litre needs about 16.7 litres. At ₹101.54 a litre that is **about ₹1,690 a month**.
 
-- Use a properly earthed wall socket, not a multi-plug extension board.
-- Charge in a dry, ventilated spot, away from anything flammable.
-- Check your last few bills: if your household sits near a slab boundary, plan on ~₹5/unit for the scooter's extra units.
+You can change any of these numbers in our [running-cost calculator](/calculators/).
 
-## The bottom line
+## Mohali and Panchkula
 
-Home charging a low-speed EV is cheap, simple and needs no infrastructure: a normal socket, about two units a night, roughly ₹10 a full charge at an all-in ₹5/unit. Across Chandigarh, Mohali and Panchkula alike, the running cost is low enough that the petrol comparison stops being close.
+Mohali is billed by PSPCL on the Punjab tariff, and Punjab domestic connections also get free units each month under the state scheme. Panchkula is billed by UHBVN on the Haryana tariff, and the domestic rate there depends on your sanctioned load. We have not yet checked these two schedules against the official orders, so we don't quote their rates here. Use the per-unit figure on your own bill in the calculator. The method above is the same everywhere.
+
+## Before you plug in: a checklist
+
+- [ ] Use a properly earthed **wall socket** that suits the charger's plug, not a multi-plug extension board.
+- [ ] Charge in a dry, ventilated spot, away from anything flammable.
+- [ ] Use the charger that came with the scooter. A cheaper replacement may not match the battery.
+- [ ] Unplug once the charge completes.
+- [ ] In a housing society, agree in writing where you will charge and how the units will be metered.
+
+For charging without a garage, see [charging when you live in a flat](/guides/charging-without-a-garage/). For the full petrol comparison, see [petrol vs EV scooter cost](/guides/petrol-vs-ev-scooter-cost/).
 
 ## Sources
 
-- Joint Electricity Regulatory Commission (JERC) / Chandigarh Power Distribution Ltd domestic tariff order, effective 1 November 2025 (tiered: \~₹2.75/unit lowest slab, \~₹4.80 for 151–400 units, \~₹5.40 above 400); reported in *The Tribune*, Oct/Nov 2025.
-- Mohali / Punjab domestic tariff (PSPCL), \~₹5.40/unit for the first 300 units; Panchkula / Haryana comparable.
-- Zelio official guidance and EV India running-cost figures; June 2026.
+- Joint Electricity Regulatory Commission (JERC), tariff order for Chandigarh Power Distribution Ltd, Petition No. 150/2025, 30 October 2025, Table 121 (approved tariff for FY 2025-26 to FY 2029-30). [Approved tariff schedule (PDF)](https://www.chandigarhpower.com/CPDLDOC/Approved_Tariff_Schedule.pdf). Checked 19 December 2026.
+- Petrol price in Chandigarh: ₹101.54 a litre, as reported in early December 2026. Check the day's price at your pump.
+- Energy per charge (~2 units for ~60 km) and petrol mileage (45 km a litre) are working assumptions, stated so you can replace them with your own figures.

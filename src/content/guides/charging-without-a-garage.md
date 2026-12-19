@@ -7,7 +7,7 @@ heroImage: "/images/charging-without-a-garage-hero.webp"
 author: "rajinder-singh"
 reviewedBy: "rajinder-singh"
 datePublished: 2026-06-15
-dateModified: 2026-06-15
+dateModified: 2026-12-19
 tags: ["Charging", "low-speed", "Tricity"]
 draft: false
 ---
@@ -76,7 +76,7 @@ Public charging works best as a fallback, not a daily plan, for most flat reside
 
 Understanding the numbers helps when negotiating with a landlord or society.
 
-A full charge consumes around 2 units of electricity, per the verified charging data for this class. In Chandigarh, the JERC domestic tariff — effective from 1 November 2025, under the JERC five-year tariff order — runs from around Rs 2.75 per unit at the lowest slab to around Rs 5.40 per unit above 400 units per month, with a fixed charge of approximately Rs 20 to 30 per kW per month and a small electricity duty. In Mohali, PSPCL charges around Rs 5.40 per unit for the first 300 units. Panchkula, under UHBVN, is broadly comparable.
+A full charge consumes around 2 units of electricity, per the verified charging data for this class. In Chandigarh, the domestic tariff for 2026-27 (JERC order of 30 October 2025) runs from ₹2.95 a unit for the first 100 units to ₹5.40 above 400 units, plus a fixed charge of ₹30 per kW a month. Mohali (PSPCL) and Panchkula (UHBVN) bill on their own state tariffs, so check the rate on your own bill there.
 
 Using approximately Rs 5 per unit as an honest all-in working figure:
 

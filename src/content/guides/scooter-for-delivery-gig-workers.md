@@ -7,7 +7,7 @@ heroImage: "/images/scooter-for-delivery-gig-workers-hero.webp"
 author: "rajinder-singh"
 reviewedBy: "rajinder-singh"
 datePublished: 2026-06-14
-dateModified: 2026-06-14
+dateModified: 2026-12-19
 tags: ["Buying Guide", "low-speed", "Tricity"]
 draft: false
 ---
@@ -42,7 +42,7 @@ The minimum age to ride is 16, under CMVR.
 
 For delivery and gig workers, fuel is a direct operating cost. The math here is straightforward.
 
-A full charge on a typical low-speed scooter uses approximately 2 units of electricity. Using roughly Rs 5 per unit as an honest all-in basis — the JERC tariff order for Chandigarh (effective 1 November 2025, covering FY 2025-26 to 2029-30) shows domestic rates ranging from around Rs 2.75 per unit at the lowest slab to around Rs 5.40 per unit above 400 units, and PSPCL rates for Mohali sit around Rs 5.40 per unit for the first 300 units — a full charge costs approximately Rs 10. Over a range of around 60 km, that works out to roughly Rs 0.17 per km, per verified charging-cost data.
+A full charge on a typical low-speed scooter uses approximately 2 units of electricity. At ₹5.00 a unit — Chandigarh's 2026-27 rate for 301–400 units under the JERC order of 30 October 2025 — a full charge costs approximately Rs 10. Over a range of around 60 km, that works out to roughly Rs 0.17 per km.
 
 The petrol equivalent for the same distance costs in the range of Rs 150 to Rs 200. That comparison is not cherry-picked; it reflects the verified cost figures available for this segment.
 

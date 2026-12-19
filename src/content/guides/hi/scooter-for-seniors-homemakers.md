@@ -7,7 +7,7 @@ heroImage: "/images/scooter-for-seniors-homemakers-hi-hero.webp"
 author: "rajinder-singh"
 reviewedBy: "rajinder-singh"
 datePublished: 2026-06-14
-dateModified: 2026-06-14
+dateModified: 2026-12-19
 tags: ["Buying Guide", "low-speed", "Tricity"]
 draft: false
 ---
@@ -68,7 +68,7 @@ Seniors के लिए सबसे बड़ी चिंता होती 
 
 यह वो हिसाब है जो हर कोई पूछता है।
 
-JERC के tariff order (FY 2025-26 से 2029-30) के हिसाब से Chandigarh में domestic बिजली का realistic all-in rate करीब **₹5 per unit** है (जो घर जितनी कम बिजली इस्तेमाल करते हैं, उनका rate इससे कम भी हो सकता है — lowest slab करीब ₹2.75/unit है)। Mohali में PSPCL का rate पहले 300 units तक करीब ₹5.40/unit है, और Panchkula (Haryana, UHBVN) भी इसी range में है।
+Chandigarh का 2026-27 का domestic tariff (JERC order, 30 अक्टूबर 2025) पहले 100 units पर ₹2.95 से शुरू होकर 400 units से ऊपर ₹5.40 तक जाता है; 301–400 units पर ₹5.00। Mohali (PSPCL) और Panchkula (UHBVN) में बिल अपने राज्य के tariff पर बनता है, इसलिए वहाँ अपने bill पर लिखी दर देखें। Running cost के हिसाब के लिए हम ₹5.00 प्रति unit लेते हैं।
 
 **चलिए हिसाब लगाते हैं:**
 
