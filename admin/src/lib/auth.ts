@@ -1,8 +1,27 @@
-// Stateless HMAC session — single admin, credentials in env:
-//   ADMIN_EMAIL, ADMIN_PASSWORD, SESSION_SECRET
+// Stateless HMAC session — single admin.
+// SESSION_SECRET stays in env; login credentials live in the `settings` table
+// (keys admin_email / admin_password_hash) so they can be rotated from the DB
+// without a Vercel env var change + redeploy.
 // Token = "<expiryMs>.<HMAC-SHA256(expiryMs)>" in an HttpOnly cookie.
-import { createHmac, timingSafeEqual } from 'node:crypto';
+import { createHmac, randomBytes, scryptSync, timingSafeEqual } from 'node:crypto';
 import { env } from './env';
+import { getSetting } from './settings';
+
+const SCRYPT_KEYLEN = 64;
+
+export function hashPassword(password: string): string {
+  const salt = randomBytes(16).toString('hex');
+  const hash = scryptSync(password, salt, SCRYPT_KEYLEN).toString('hex');
+  return `${salt}:${hash}`;
+}
+
+function verifyPassword(password: string, stored: string): boolean {
+  const [salt, hash] = stored.split(':');
+  if (!salt || !hash) return false;
+  const want = Buffer.from(hash, 'hex');
+  const got = scryptSync(password, salt, SCRYPT_KEYLEN);
+  return want.length === got.length && timingSafeEqual(want, got);
+}
 
 export const COOKIE_NAME = 'evchd_admin';
 
@@ -28,13 +47,10 @@ export function verifyToken(tok?: string): boolean {
   return want.length === got.length && timingSafeEqual(want, got);
 }
 
-/** Constant-time credential check against env. */
-export function checkCredentials(email: string, password: string): boolean {
-  const wantEmail = env('ADMIN_EMAIL');
-  const wantPass = env('ADMIN_PASSWORD');
-  if (!wantEmail || !wantPass) return false;
-  const a = Buffer.from(password);
-  const b = Buffer.from(wantPass);
-  const passOk = a.length === b.length && timingSafeEqual(a, b);
-  return email.trim().toLowerCase() === wantEmail.trim().toLowerCase() && passOk;
+/** Constant-time credential check against the `settings` table. */
+export async function checkCredentials(email: string, password: string): Promise<boolean> {
+  const wantEmail = await getSetting('admin_email');
+  const storedHash = await getSetting('admin_password_hash');
+  if (!wantEmail || !storedHash) return false;
+  return email.trim().toLowerCase() === wantEmail.trim().toLowerCase() && verifyPassword(password, storedHash);
 }

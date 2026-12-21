@@ -7,7 +7,7 @@ export const POST: APIRoute = async ({ request, cookies, redirect, url }) => {
   const email = String(form.get('email') ?? '');
   const password = String(form.get('password') ?? '');
 
-  if (!checkCredentials(email, password)) return redirect('/admin/login?err=1');
+  if (!(await checkCredentials(email, password))) return redirect('/admin/login?err=1');
 
   cookies.set(COOKIE_NAME, makeToken(), {
     httpOnly: true,
